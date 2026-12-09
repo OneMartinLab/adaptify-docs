@@ -24,7 +24,7 @@ Terms you'll see in Adaptify and in these docs, in alphabetical order.
 - **Manual:** The product page tab for rating and rules manuals. Adaptify extracts rules from them.
 - **OneView:** The area in the left navigation, after **Filing Manager**, where you track state filings, browse the forms and rate/rule libraries, and run OneView reports.
 - **Objection:** A question or issue the state raises about a filing. You add and track objections and your responses on the filing's **Objections** tab.
-- **Phase:** A stage in a Workbench project: **Select**, **Review**, **Approve** and **End**. Use **Submit** to move work to the next phase.
+- **Phase:** A stage in a Workbench project, for example **Select**, **Review**, **Approve** and **End**. Your organization's workflow template sets the phases. Use **Submit** to move work to the next phase.
 - **Prior approval:** An approval type you can choose when you complete a project as Admitted and when you record a submission.
 - **Process documents:** The Vault action that turns uploaded files into product assets and extracts rules from your manuals.
 - **Product update:** A Workbench project that updates the forms, rates or rules of a product that's already in the Vault.
@@ -33,3 +33,4 @@ Terms you'll see in Adaptify and in these docs, in alphabetical order.
 - **Shared:** A badge on a document used in more than one state, for example **Shared · 2**.
 - **Supporting Materials:** The product page tab for supporting documents.
 - **Update:** A badge on a form that changed in a release.
+- **Workflow template:** The phases, assignees, actions and permissions a kind of project follows. Admins create them in **System Administration** → **Workflow templates**. See [Workflow templates](../admin/workflow-templates/index.md).

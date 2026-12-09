@@ -3,7 +3,7 @@ title: Set phase permissions
 audience: external
 goals:
   - Choose what each phase's assignee can do
-  - Save the template and make it Active
+  - Save the template and set it to Active when it's ready
 video: ""
 ---
 
@@ -23,7 +23,7 @@ The tab says: "What the assignee can do in the project while each business phase
       <figcaption>The <strong>Phase permissions</strong> tab in Edit mode. Each column is a phase, and each row is something the assignee can do.</figcaption>
     </figure>
 
-3. Go through every column. Tick what the phase should allow. Untick anything it shouldn't do, then save. Review each phase on its own, and take extra care with permissions that change or delete work, such as **Delete form**.
+3. Every box starts ticked, so each phase begins with every permission. Go through each column and untick anything that phase shouldn't do. Take extra care with permissions that change or delete work, such as **Delete form**.
 
     <figure markdown="span">
       ![The Phase permissions grid after unticking, with 5 of 12 for Draft, 2 of 12 for Peer Review and 1 of 12 for Manager Approval](../../assets/workflow-templates/permissions-after-unticking.webp)
@@ -60,7 +60,7 @@ Happy with your template? Set **Status** to **Active** when it's ready:
 2. Select **Edit**, set **Status** to **Active**, and select **Save changes**.
 
 !!! warning "TODO verify"
-    This step was not tried. Confirm that **Active** is what makes a template available when someone creates a project.
+    Confirm what **Active** changes for projects, and what **Draft** and **Inactive** do.
 
 ## Next
 

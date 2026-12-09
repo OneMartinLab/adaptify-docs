@@ -33,4 +33,4 @@ Terms you'll see in Adaptify and in these docs, in alphabetical order.
 - **Shared:** A badge on a document used in more than one state, for example **Shared · 2**.
 - **Supporting Materials:** The product page tab for supporting documents.
 - **Update:** A badge on a form that changed in a release.
-- **Workflow template:** The phases, assignees, actions and permissions a kind of project follows. Admins create them in **System Administration** → **Workflow templates**. See [Workflow templates](../admin/workflow-templates/index.md).
+- **Workflow template:** The phases, assignees, actions and permissions that projects created from it follow. Admins create them in **System Administration**, on the **Workflow definition** card. See [Workflow templates](../admin/workflow-templates/index.md).

@@ -28,7 +28,7 @@ If you plan to use **User group** or **Specific people**, make sure the right us
 
 Start with a name, a short description and a **Category**. Leave **Status** on **Draft** while you build.
 
-1. Go to **System Administration** → **Workflow templates** and select **+ New template**. The **Create workflow** dialog opens.
+1. In **System Administration**, open the **Workflow definition** card. On the **Workflow templates** page, select **+ New template**. The **Create workflow** dialog opens.
 
     <figure markdown="span">
       ![The empty Create workflow dialog, with Workflow name, Description, Category and Status](../../assets/workflow-templates/create-dialog-empty.webp)
@@ -37,7 +37,7 @@ Start with a name, a short description and a **Category**. Leave **Status** on *
 
 2. Fill in the fields. All four are required.
     - **Workflow name**, for example "Credit Approval".
-    - **Description**. Say what the workflow is for and where it applies.
+    - **Description**. Say what the workflow is for.
     - **Category**. Choose **Clause Extraction**, **Form**, **Rate** or **Rule**. You can type to filter the list.
     - **Status**. Leave it on **Draft** while you build.
 
@@ -52,9 +52,6 @@ Start with a name, a short description and a **Category**. Leave **Status** on *
       ![The Workflow templates list after creating a template, showing the new template as Draft with phases Select, End](../../assets/workflow-templates/list-after-create.webp)
       <figcaption>The new template is in the list as <strong>Draft</strong>, with two phases: <strong>Select</strong> and <strong>End</strong>.</figcaption>
     </figure>
-
-!!! warning "TODO verify"
-    The template shows only **Category** as the way it is tied to the work it serves. Confirm how to tie a template to a line of business or project type.
 
 ## Open the template and edit it
 
@@ -162,6 +159,9 @@ Tell **Submit** where to go next, and tell **Reject** where to send work back.
 
     Check every phase, including the first. Make sure each **Submit** leads where you intend.
 
+    !!! warning "Set the first phase's Next phase"
+        A new template's first phase starts with **Submit** going to **End**. Point it at your next phase so the work goes through every review.
+
 ## Allow sub-flows (optional)
 
 Want assignees to start related work during a phase? Pick the other templates they can use as sub-projects.
@@ -187,5 +187,5 @@ Want assignees to start related work during a phase? Pick the other templates th
 
 ## Next
 
-- [Set phase permissions](phase-permissions.md), then make the template **Active**.
+- [Set phase permissions](phase-permissions.md)
 - [Phases, assignees and actions](phases-and-assignees.md)

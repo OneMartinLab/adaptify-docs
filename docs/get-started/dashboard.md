@@ -27,11 +27,7 @@ The Dashboard is the first page you see after you sign in. Use it to see where y
 |---|---|
 | **New project** | **Workbench**, where you choose **+ New project** to start a project. |
 | **Import product** | **Product Vault**, where you choose **Add product** to add a product. |
-| **Workflow management** | Your workflows, such as **Product Update** and **Rate Update**. Admins build and edit them as [workflow templates](../admin/workflow-templates/index.md). |
 | **Team management** | Administration for your organization's people and access. |
-
-!!! warning "TODO verify"
-    Confirm where the **Workflow management** quick action opens, and whether it leads to **System Administration** → **Workflow templates**. That page uses **+ New template** to add a template.
 
 ## Pick up your next task
 

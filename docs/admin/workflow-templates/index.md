@@ -21,14 +21,14 @@ A workflow template is the approval path your company wants a piece of work to f
 - **Clear approvals, with a way back.** Each phase's **Submit** leads to the phase you choose. **Review** and **Approve** phases also get **Reject**, so work can go back for another pass.
 - **Each phase does only what it should.** **Phase permissions** let you decide what the assignee can do while each phase is active, such as letting reviewers view the package without deleting forms. Projects already using the template keep the permissions they were created with.
 
-## Open Workflow templates
+## Open the Workflow templates page
 
 1. In the left navigation, under **Administration**, open **System Administration**.
-2. Choose **Workflow templates**.
+2. Choose the **Workflow definition** card. The **Workflow templates** page opens.
 
 <figure markdown="span">
   ![The Workflow templates page, with summary cards and a Templates list with Template name, Description, Phases, Projects, Category and Status columns](../../assets/workflow-templates/list-with-new-template.webp)
-  <figcaption>The <strong>Workflow templates</strong> page. Select <strong>+ New template</strong> to add one. This page is admin-only.</figcaption>
+  <figcaption>The <strong>Workflow templates</strong> page. Select <strong>+ New template</strong> to add one.</figcaption>
 </figure>
 
 The page opens with this line: "A template sets the phases, the permissions each phase type grants and who can be assigned. Each project gets its own copy and can change it."
@@ -42,18 +42,18 @@ To find a template, use **Search** or the **Categories** and **Status** filters.
 Every template has one **Category**. It says which kind of work the template is for: **Form**, **Rate**, **Rule** or **Clause Extraction** when you create it.
 
 !!! warning "TODO verify"
-    The template page shows **Category** only. It has no field for a line of business or a project type. Confirm how a template is tied to a line of business or project type, and where that is set.
+    The template page shows **Category** only. Confirm whether a template can also be tied to a line of business or project type.
 
 Every template also has a **Status**: **Draft**, **Active** or **Inactive**. New templates start as **Draft**, so you can build them first.
 
 !!! warning "TODO verify"
-    Confirm whether **Active** is what makes a template available when someone creates a project, and what **Draft** and **Inactive** do at that point.
+    Confirm what **Draft**, **Active** and **Inactive** each mean when someone creates a project.
 
 ## How projects use a template
 
 - When someone creates a project from a template, that person picks the user group or people for each phase. Only assignable members of user groups with access to the project's product are offered.
 - Each project gets its own copy of the template.
-- Permission changes apply to projects created from then on. Projects already using the template keep the permissions they were created with.
+- Template changes apply to projects created from then on. Projects already using the template keep the permissions they were created with.
 
 !!! warning "TODO verify"
     Confirm who can change a project's copy of a template, and where they do it.

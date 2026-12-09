@@ -24,11 +24,11 @@ A template is a chain of business phases. Each phase has a type, an assignee, an
 
 Every template starts with two phases: a **Select** phase (**Data Entry**) and an **End** phase (**Finalize**). You can rename and retype the first phase. You can't delete it or **End**.
 
-**Add phase** offers **Review**, **Approve** and **Sub-Flow**. To use **Data Entry** or **Finalize**, change the **Phase type** of an existing phase.
+**+ Add phase** offers **Review**, **Approve** and **Sub-Flow**. To use **Data Entry** or **Finalize**, change the **Phase type** of an existing phase.
 
 ## Assign to
 
-**Assign to** sets the kind of assignee for a phase. You choose the actual people or groups when you create a project.
+**Assign to** sets the kind of assignee for a phase. Whoever creates a project picks the actual people or groups.
 
 | Option | What it means |
 |---|---|

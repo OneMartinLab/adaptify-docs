@@ -25,7 +25,7 @@ Use the left navigation to move between the areas below at any time. It also lis
 The Dashboard is the first page you see. It gives you a quick view of your projects, pending tasks and products.
 
 - The summary cards show **Active projects**, **Pending tasks**, **Products in Vault** and **Total assets (forms and manuals)**.
-- **Quick actions** start common work: **New project**, **Import product**, **Workflow management** and **Team management**.
+- **Quick actions** start common work: **New project**, **Import product** and **Team management**.
 - **Your tasks** lists your tasks, each with its type, time and status. **Active projects** lists the work underway.
 - **Recent activity**, below them, shows what's happened recently across your projects, such as a note added or a project moved to End. Choose **View all** to see more.
 

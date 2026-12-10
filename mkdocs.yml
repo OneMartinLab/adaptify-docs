@@ -132,6 +132,11 @@ nav:
       - reports/index.md
   - Administration:
       - OneView projects and access: admin/oneview-projects-and-access.md
+      - Workflow templates:
+          - admin/workflow-templates/index.md
+          - Create a workflow template: admin/workflow-templates/create.md
+          - Phases, assignees and actions: admin/workflow-templates/phases-and-assignees.md
+          - Set phase permissions: admin/workflow-templates/phase-permissions.md
   - Reference:
       - reference/index.md
       - Glossary: reference/glossary.md

@@ -1,0 +1,3926 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for the Adaptify platform">
+      
+      
+      
+        <link rel="canonical" href="https://ashnaikadaptify.github.io/adaptify-docs/admin/workflow-templates/create/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../phases-and-assignees/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Create a workflow template - Adaptify Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <script>
+  try {
+    var adaptifyTab = localStorage.getItem("adaptify-sidebar-tab");
+    if (adaptifyTab === "home" || adaptifyTab === "bookmarks") {
+      document.documentElement.setAttribute("data-sidebar-tab", adaptifyTab);
+    }
+  } catch (e) {}
+  </script>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#create-a-workflow-template" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="Adaptify Docs" class="md-header__button md-logo" aria-label="Adaptify Docs" data-md-component="logo">
+      
+  <img src="../../../assets/adaptify-logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Adaptify Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Create a workflow template
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AshNaikAdaptify/adaptify-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    AshNaikAdaptify/adaptify-docs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="Adaptify Docs" class="md-nav__button md-logo" aria-label="Adaptify Docs" data-md-component="logo">
+      
+  <img src="../../../assets/adaptify-logo.png" alt="logo">
+
+    </a>
+    Adaptify Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AshNaikAdaptify/adaptify-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    AshNaikAdaptify/adaptify-docs
+  </div>
+</a>
+    </div>
+  
+  <div class="adaptify-sidenav">
+    <div class="adaptify-sidenav__tabs" role="tablist" aria-label="Sidebar">
+      <button type="button" class="adaptify-sidenav__tab" role="tab" id="adaptify-tab-home" aria-controls="adaptify-panel-home" aria-selected="true" tabindex="0">Home</button>
+      <button type="button" class="adaptify-sidenav__tab" role="tab" id="adaptify-tab-bookmarks" aria-controls="adaptify-panel-bookmarks" aria-selected="false" tabindex="-1">Bookmarks</button>
+    </div>
+    <div class="adaptify-sidenav__panel" role="tabpanel" id="adaptify-panel-home" aria-labelledby="adaptify-tab-home">
+      <div class="adaptify-sidenav__tools">
+        <button type="button" class="adaptify-sidenav__tool" data-nav-expand="none" aria-label="Collapse all sections">
+          <span class="adaptify-sidenav__glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v2h17V5M4 11h17V9H4m0 10h17v-2H4m0-2h17v-2H4z"/></svg></span>
+          <span class="adaptify-tip" aria-hidden="true">Collapse all sections</span>
+        </button>
+        <button type="button" class="adaptify-sidenav__tool" data-nav-expand="all" aria-label="Expand all sections">
+          <span class="adaptify-sidenav__glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 3h6v4H3zm12 7h6v4h-6zm0 7h6v4h-6zm-2-4H7v5h6v2H5V9h2v2h6z"/></svg></span>
+          <span class="adaptify-tip" aria-hidden="true">Expand all sections</span>
+        </button>
+      </div>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+          
+          
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../get-started/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Introduction
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../get-started/components/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Adaptify at a glance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../get-started/sign-in/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sign in and Org Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../get-started/dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../get-started/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first 10 minutes: tour a product
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../get-started/assistant/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assistant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../product-vault/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Product Vault
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Product Vault
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/bring-in-a-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bring a product into the Vault
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/before-you-start/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before you start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/create-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create a product
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/import-documents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upload documents for a state
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../product-vault/process-documents/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add metadata and process documents
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Add metadata and process documents
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/process-documents/form-metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add form numbers and editions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/process-documents/manual-editions-and-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add manual editions and set up rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/process-documents/run-processing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Process documents and check the rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/review-and-publish/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review and publish
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/releases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Understand releases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/shared-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shared assets across states
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_10" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../product-vault/add-a-state/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add a state to a product
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_10" id="__nav_3_10_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Add a state to a product
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/add-a-state/edit-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add a state with Edit product
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/add-a-state/from-existing-state/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Copy a state's forms to a new state
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/delete-a-state/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Delete a State
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../product-vault/delete-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Delete Product
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../workbench/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project Workbench
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Project Workbench
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../workbench/create-project/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create a project
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Create a project
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workbench/create-project/product-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a product update
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workbench/create-project/new-jurisdiction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a project to add a state
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workbench/update-forms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Update forms
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workbench/update-rates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Update rates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workbench/update-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Update rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workbench/phases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move work through phases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../workbench/complete-project/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Complete a project: Admitted or Non-admitted
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_7" id="__nav_4_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Complete a project: Admitted or Non-admitted
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workbench/complete-project/admitted/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Complete as Admitted (create filings)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workbench/complete-project/non-admitted/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Complete as Non-admitted
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../workbench/new-product/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build a new product in Workbench
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_8" id="__nav_4_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build a new product in Workbench
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workbench/new-product/start/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a new product project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workbench/new-product/add-documents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add the product's documents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../workbench/new-product/finish/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Finish and publish the new product
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../release-to-new-release/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Release to New Release
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Release to New Release
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../release-to-new-release/update-in-workbench/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Update your product in Workbench
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../release-to-new-release/create-filings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Create filings from your project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../release-to-new-release/submit-to-state/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. File with the state and record the submission
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../release-to-new-release/handle-objections/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Track objections and responses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../release-to-new-release/approve-and-archive/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Record approval and archive
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../release-to-new-release/check-new-release/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Check the new release
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../filing-manager/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filing Manager
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Filing Manager
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../filing-manager/statuses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filing statuses and dispositions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../oneview/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OneView
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OneView
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../oneview/filings-grid-and-filters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filings grid and filters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../oneview/filing-detail/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filing detail
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../oneview/search-and-saved-searches/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Search and saved searches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../oneview/export/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Export filings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../oneview/libraries/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Forms and rate/rule libraries
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../oneview/reports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OneView reports
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../rating/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rating
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Rating
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../rating-catalog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rating Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../rating/rating-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rating structures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../rating/open-a-rater/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open a rater
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../rating/rating-tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rating tables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../rating/calculations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Calculations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../rating/rate-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rate order
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../rating/test-a-rater/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test a rater
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../intelligence/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Intelligence
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_9" id="__nav_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Intelligence
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../intelligence/clause-library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Clause Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../intelligence/statute-library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Statute Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../intelligence/objection-library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Objection Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../reports/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reports
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reports
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administration
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Administration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../oneview-projects-and-access/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OneView projects and access
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflow templates
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_11_2" id="__nav_11_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_11_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_11_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Workflow templates
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create a workflow template
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create a workflow template
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+<div class="adaptify-actions">
+  <button type="button" class="adaptify-btn" data-bookmark aria-pressed="false" title="Bookmark this page"><span class="adaptify-star">&#9734;</span> <span data-bookmark-label>Bookmark</span></button>
+  <div class="adaptify-share">
+    <button type="button" class="adaptify-btn" data-share-toggle aria-expanded="false">Share</button>
+    <div class="adaptify-share__menu" hidden>
+      <button type="button" data-share="copy">Copy link</button>
+      <a data-share="email" href="#">Email</a>
+      <button type="button" data-share="native" hidden>Share via&hellip;</button>
+      <button type="button" data-share="md">Copy page as Markdown</button>
+    </div>
+  </div>
+  <span class="adaptify-toast" role="status" aria-live="polite"></span>
+</div>
+
+
+<div class="adaptify-goals">
+  <p class="adaptify-goals__title">What this page helps you do</p>
+  <ul><li>Create a workflow template and give it phases</li><li>Choose who works on each phase</li><li>Connect the phases with Submit and Reject</li></ul>
+</div>
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc"><span class="md-nav__icon md-icon"></span>On this page</label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      <li class="md-nav__item">
+  <a href="#create-the-template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create the template
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#open-the-template-and-edit-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open the template and edit it
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#set-up-the-first-phase" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set up the first phase
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#add-the-remaining-phases" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add the remaining phases
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#connect-the-phases" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connect the phases
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#allow-sub-flows-optional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Allow sub-flows (optional)
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#save" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Save
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next
+      
+    </span>
+  </a>
+  
+</li>
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phases-and-assignees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Phases, assignees and actions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phase-permissions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Set phase permissions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../reference/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_12" id="__nav_12_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../support/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Support
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Support
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+      </ul>
+    </div>
+    <div class="adaptify-sidenav__panel" role="tabpanel" id="adaptify-panel-bookmarks" aria-labelledby="adaptify-tab-bookmarks" hidden tabindex="0">
+      <div class="adaptify-bookmarks" data-bookmarks></div>
+    </div>
+  </div>
+</nav>
+<script>
+(function () {
+  try {
+    if (localStorage.getItem("adaptify-sidebar-tab") !== "bookmarks") return;
+  } catch (e) { return; }
+  var home = document.getElementById("adaptify-tab-home");
+  var marks = document.getElementById("adaptify-tab-bookmarks");
+  var homePanel = document.getElementById("adaptify-panel-home");
+  var marksPanel = document.getElementById("adaptify-panel-bookmarks");
+  if (!home || !marks || !homePanel || !marksPanel) return;
+  home.setAttribute("aria-selected", "false");
+  home.tabIndex = -1;
+  marks.setAttribute("aria-selected", "true");
+  marks.tabIndex = 0;
+  homePanel.hidden = true;
+  marksPanel.hidden = false;
+})();
+</script>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+<div class="adaptify-actions">
+  <button type="button" class="adaptify-btn" data-bookmark aria-pressed="false" title="Bookmark this page"><span class="adaptify-star">&#9734;</span> <span data-bookmark-label>Bookmark</span></button>
+  <div class="adaptify-share">
+    <button type="button" class="adaptify-btn" data-share-toggle aria-expanded="false">Share</button>
+    <div class="adaptify-share__menu" hidden>
+      <button type="button" data-share="copy">Copy link</button>
+      <a data-share="email" href="#">Email</a>
+      <button type="button" data-share="native" hidden>Share via&hellip;</button>
+      <button type="button" data-share="md">Copy page as Markdown</button>
+    </div>
+  </div>
+  <span class="adaptify-toast" role="status" aria-live="polite"></span>
+</div>
+
+
+<div class="adaptify-goals">
+  <p class="adaptify-goals__title">What this page helps you do</p>
+  <ul><li>Create a workflow template and give it phases</li><li>Choose who works on each phase</li><li>Connect the phases with Submit and Reject</li></ul>
+</div>
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc"><span class="md-nav__icon md-icon"></span>On this page</label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      <li class="md-nav__item">
+  <a href="#create-the-template" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create the template
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#open-the-template-and-edit-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open the template and edit it
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#set-up-the-first-phase" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Set up the first phase
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#add-the-remaining-phases" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add the remaining phases
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#connect-the-phases" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Connect the phases
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#allow-sub-flows-optional" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Allow sub-flows (optional)
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#save" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Save
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next
+      
+    </span>
+  </a>
+  
+</li>
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+  
+                  
+
+
+
+  <a href="https://github.com/AshNaikAdaptify/adaptify-docs/edit/main/docs/admin/workflow-templates/create.md" title="Edit this page on GitHub" aria-label="Edit this page on GitHub" class="md-content__button md-icon" rel="edit">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg>
+  </a>
+
+<p class="adaptify-eyebrow">Workflow templates</p>
+
+
+  
+  <h1 id="create-a-workflow-template">Create a workflow template<a class="headerlink" href="#create-a-workflow-template" title="Permanent link">&para;</a></h1>
+  
+
+
+
+  
+<p>Build a template in <strong>Draft</strong>, add its phases, choose the kind of assignee for each one, and connect the phases. Then set its <a href="../phase-permissions/">phase permissions</a>.</p>
+<p>Sketch your process first: the phases, who acts in each one, where a rejection should go and what each phase may do. Then building the template goes quickly. Plan these:</p>
+<ul>
+<li>The phase names and their order.</li>
+<li>Which phases review or approve.</li>
+<li>The kind of assignee for each phase.</li>
+<li>Where a rejection should send the work back.</li>
+</ul>
+<p>If you plan to use <strong>User group</strong> or <strong>Specific people</strong>, make sure the right user groups exist and have access to the product.</p>
+<div class="admonition warning">
+<p class="admonition-title">TODO verify</p>
+<p>Where user groups are set up, and what makes a member "assignable", has not been checked. Confirm the path and add it here.</p>
+</div>
+<h2 id="create-the-template">Create the template<a class="headerlink" href="#create-the-template" title="Permanent link">&para;</a></h2>
+<p>Start with a name, a short description and a <strong>Category</strong>. Leave <strong>Status</strong> on <strong>Draft</strong> while you build.</p>
+<ol>
+<li>
+<p>In <strong>System Administration</strong>, open the <strong>Workflow definition</strong> card. On the <strong>Workflow templates</strong> page, select <strong>+ New template</strong>. The <strong>Create workflow</strong> dialog opens.</p>
+<p><figure markdown="span">
+  <img alt="The empty Create workflow dialog, with Workflow name, Description, Category and Status" src="../../../assets/workflow-templates/create-dialog-empty.webp" />
+  <figcaption>The <strong>Create workflow</strong> dialog. <strong>Status</strong> starts as <strong>Draft</strong>, and <strong>Create</strong> stays disabled until every field is filled.</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Fill in the fields. All four are required.</p>
+<ul>
+<li><strong>Workflow name</strong>, for example "Credit Approval".</li>
+<li><strong>Description</strong>. Say what the workflow is for.</li>
+<li><strong>Category</strong>. Choose <strong>Clause Extraction</strong>, <strong>Form</strong>, <strong>Rate</strong> or <strong>Rule</strong>. You can type to filter the list.</li>
+<li><strong>Status</strong>. Leave it on <strong>Draft</strong> while you build.</li>
+</ul>
+<p><figure markdown="span">
+  <img alt="The Category list open in the Create workflow dialog, with Clause Extraction, Form, Rate and Rule" src="../../../assets/workflow-templates/create-category-options.webp" />
+  <figcaption>Open <strong>Category</strong> and choose the kind of work this template is for.</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Select <strong>Create</strong>. The dialog closes and the new template appears in the list, with <strong>Draft</strong> status and the phases <strong>Select, End</strong>.</p>
+<p><figure markdown="span">
+  <img alt="The Workflow templates list after creating a template, showing the new template as Draft with phases Select, End" src="../../../assets/workflow-templates/list-after-create.webp" />
+  <figcaption>The new template is in the list as <strong>Draft</strong>, with two phases: <strong>Select</strong> and <strong>End</strong>.</figcaption>
+</figure></p>
+</li>
+</ol>
+<h2 id="open-the-template-and-edit-it">Open the template and edit it<a class="headerlink" href="#open-the-template-and-edit-it" title="Permanent link">&para;</a></h2>
+<ol>
+<li>
+<p>Select the new row. The template page shows the name with a <strong>Draft</strong> badge, the description, <strong>CATEGORY</strong> and <strong>ASSIGNED PROJECTS</strong>, plus <strong>Delete</strong> and <strong>Edit</strong>. It has two tabs: <strong>Phases</strong> and <strong>Phase permissions</strong>.</p>
+<p><figure markdown="span">
+  <img alt="A new template's page, with Delete and Edit buttons and a Business phases list with Select and End" src="../../../assets/workflow-templates/template-detail-new.webp" />
+  <figcaption>Every new template starts with a <strong>Select</strong> phase (Data entry) and an <strong>End</strong> phase (Finalize).</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Select <strong>Edit</strong>. <strong>Cancel</strong> and <strong>Save changes</strong> appear at the top. You can now change the name, description, <strong>Status</strong> and <strong>Category</strong>, and <strong>+ Add phase</strong> appears next to <strong>Business phases</strong>.</p>
+<p><figure markdown="span">
+  <img alt="A template in Edit mode, with Cancel, Save changes, editable fields and Add phase" src="../../../assets/workflow-templates/template-edit-mode.webp" />
+  <figcaption>In Edit mode, the header shows <strong>Cancel</strong> and <strong>Save changes</strong>.</figcaption>
+</figure></p>
+</li>
+</ol>
+<h2 id="set-up-the-first-phase">Set up the first phase<a class="headerlink" href="#set-up-the-first-phase" title="Permanent link">&para;</a></h2>
+<p>Phases are the steps of your process. Rename the first phase and choose its type and assignee. You pick the <em>kind</em> of person here. You don't name anyone. The actual people are chosen each time a project is created.</p>
+<ol>
+<li>
+<p>In <strong>Business phases</strong>, select the first phase. Under <strong>Phase details</strong>:</p>
+<ul>
+<li><strong>Phase name</strong>: rename it to suit your process, for example <strong>Draft</strong>.</li>
+<li><strong>Phase type</strong>: choose one of <strong>Approve</strong>, <strong>Data Entry</strong>, <strong>Finalize</strong>, <strong>Review</strong> or <strong>Sub-Flow</strong>. For a starting step, choose <strong>Data Entry</strong>.</li>
+</ul>
+<p><figure markdown="span">
+  <img alt="The Phase type list open, with Approve, Data Entry, Finalize, Review and Sub-Flow" src="../../../assets/workflow-templates/phase-type-options.webp" />
+  <figcaption>Open <strong>Phase type</strong> to choose the kind of step. The list has a search box.</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Under <strong>Assignment</strong>, open <strong>Assign to</strong> and choose the kind of assignee, for example <strong>Project initiator</strong>.</p>
+<p><figure markdown="span">
+  <img alt="The first phase renamed Draft with Phase type Data Entry and Assign to set to Project initiator" src="../../../assets/workflow-templates/first-phase-assignment.webp" />
+  <figcaption>The first phase, renamed <strong>Draft</strong>, with <strong>Assign to</strong> set to <strong>Project initiator</strong>.</figcaption>
+</figure></p>
+</li>
+</ol>
+<p>See <a href="../phases-and-assignees/">Phases, assignees and actions</a> for what each <strong>Assign to</strong> option means.</p>
+<h2 id="add-the-remaining-phases">Add the remaining phases<a class="headerlink" href="#add-the-remaining-phases" title="Permanent link">&para;</a></h2>
+<p>Add the steps you need. Each new phase lands just before <strong>End</strong>.</p>
+<ol>
+<li>
+<p>Select <strong>+ Add phase</strong>. In the <strong>Add business phase</strong> dialog:</p>
+<ul>
+<li>Enter a <strong>Phase name</strong>, for example <strong>Peer Review</strong>.</li>
+<li>Choose a <strong>Phase type</strong>: <strong>Review</strong> (the default), <strong>Approve</strong> or <strong>Sub-Flow</strong>.</li>
+<li>Select <strong>Add phase</strong>. The button stays disabled until you enter a name.</li>
+</ul>
+<p><figure markdown="span">
+  <img alt="The Add business phase dialog with Peer Review entered and the Review type selected" src="../../../assets/workflow-templates/add-phase-dialog.webp" />
+  <figcaption>In <strong>Add business phase</strong>, name the phase and choose its type.</figcaption>
+</figure></p>
+</li>
+<li>
+<p>With the new phase selected, choose <strong>Assign to</strong>, for example <strong>User group</strong>.</p>
+<p><figure markdown="span">
+  <img alt="Peer Review phase with Assign to set to User group, showing all four Assign to options" src="../../../assets/workflow-templates/assign-to-options.webp" />
+  <figcaption>Each option has a short description. The info box explains that the person who creates the project picks the actual group or people.</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Repeat steps 8 and 9 for each remaining step. For example, add <strong>Manager Approval</strong> with type <strong>Approve</strong> and <strong>Assign to</strong> set to <strong>Specific people</strong>.</p>
+</li>
+</ol>
+<p>New phases go in just before <strong>End</strong>. In this example the order is <strong>Draft</strong>, <strong>Peer Review</strong>, <strong>Manager Approval</strong>, <strong>End</strong>. To remove a phase you added, use its delete icon. The icon is disabled on the first phase and on <strong>End</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">TODO verify</p>
+<p>No way to reorder phases has been seen. Confirm whether you can.</p>
+</div>
+<ol>
+<li>
+<p>Assigning <strong>Specific people</strong>? Two more settings appear: <strong>Decision policy</strong> (<strong>All</strong> or <strong>Any</strong>) and <strong>Execution option</strong> (<strong>Parallel</strong> or <strong>Sequential</strong>). They start as <strong>All</strong> and <strong>Sequential</strong>.</p>
+<p><figure markdown="span">
+  <img alt="Manager Approval with Specific people selected and the Decision policy and Execution option settings showing" src="../../../assets/workflow-templates/specific-people-options.webp" />
+  <figcaption><strong>Decision policy</strong> and <strong>Execution option</strong> appear when <strong>Assign to</strong> is <strong>Specific people</strong>.</figcaption>
+</figure></p>
+<div class="admonition warning">
+<p class="admonition-title">TODO verify</p>
+<p>Confirm what <strong>Decision policy</strong> and <strong>Execution option</strong> do at runtime, and add a plain description here.</p>
+</div>
+</li>
+</ol>
+<h2 id="connect-the-phases">Connect the phases<a class="headerlink" href="#connect-the-phases" title="Permanent link">&para;</a></h2>
+<p>Tell <strong>Submit</strong> where to go next, and tell <strong>Reject</strong> where to send work back.</p>
+<ol>
+<li>
+<p>For each phase, scroll to <strong>Actions</strong>. Each action has an <strong>Action type</strong> and a <strong>Next phase</strong>.</p>
+<ul>
+<li><strong>Data Entry</strong> phases have <strong>Submit</strong> only.</li>
+<li><strong>Review</strong> and <strong>Approve</strong> phases have <strong>Submit</strong> and <strong>Reject</strong>.</li>
+<li><strong>Submit</strong> needs a <strong>Next phase</strong>. <strong>Reject</strong> is optional.</li>
+<li><strong>Next phase</strong> lists the other phases, so a phase can't lead to itself.</li>
+</ul>
+<p><figure markdown="span">
+  <img alt="The Next phase list open for Submit, listing the other phases and End" src="../../../assets/workflow-templates/next-phase-options.webp" />
+  <figcaption>Open <strong>Next phase</strong> to choose where <strong>Submit</strong> or <strong>Reject</strong> sends the work.</figcaption>
+</figure></p>
+</li>
+<li>
+<p>Set every transition. In this example:</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th><strong>Submit</strong> goes to</th>
+<th><strong>Reject</strong> goes to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Draft</strong></td>
+<td><strong>Peer Review</strong></td>
+<td>None</td>
+</tr>
+<tr>
+<td><strong>Peer Review</strong></td>
+<td><strong>Manager Approval</strong></td>
+<td><strong>Draft</strong></td>
+</tr>
+<tr>
+<td><strong>Manager Approval</strong></td>
+<td><strong>End</strong></td>
+<td><strong>Peer Review</strong></td>
+</tr>
+</tbody>
+</table>
+<p><figure markdown="span">
+  <img alt="Peer Review actions: Submit goes to Manager Approval and Reject goes to Draft" src="../../../assets/workflow-templates/review-phase-actions.webp" />
+  <figcaption><strong>Peer Review</strong>: <strong>Submit</strong> goes to <strong>Manager Approval</strong>, and <strong>Reject</strong> sends the work back to <strong>Draft</strong>.</figcaption>
+</figure></p>
+<p>Check every phase, including the first. Make sure each <strong>Submit</strong> leads where you intend.</p>
+<div class="admonition warning">
+<p class="admonition-title">Set the first phase's Next phase</p>
+<p>A new template's first phase starts with <strong>Submit</strong> going to <strong>End</strong>. Point it at your next phase so the work goes through every review.</p>
+</div>
+</li>
+</ol>
+<h2 id="allow-sub-flows-optional">Allow sub-flows (optional)<a class="headerlink" href="#allow-sub-flows-optional" title="Permanent link">&para;</a></h2>
+<p>Want assignees to start related work during a phase? Pick the other templates they can use as sub-projects.</p>
+<ol>
+<li>
+<p>In <strong>Allowed sub-flows</strong>, choose one or more other templates. The card says: "Assignees can manually create sub-projects using these workflows during this phase." If you choose none, the card reads "No sub-flows configured".</p>
+<p><figure markdown="span">
+  <img alt="The Allowed sub-flows list open, showing the other templates" src="../../../assets/workflow-templates/allowed-sub-flows.webp" />
+  <figcaption><strong>Allowed sub-flows</strong> lists your other templates. Assignees can create sub-projects from them while this phase is active.</figcaption>
+</figure></p>
+<div class="admonition warning">
+<p class="admonition-title">TODO verify</p>
+<p>How assignees start a sub-project at runtime, and how a <strong>Sub-Flow</strong> phase type differs from <strong>Allowed sub-flows</strong>, has not been checked.</p>
+</div>
+</li>
+</ol>
+<h2 id="save">Save<a class="headerlink" href="#save" title="Permanent link">&para;</a></h2>
+<ol>
+<li>
+<p>Select <strong>Save changes</strong>. A green "Changes saved successfully" message appears and the page returns to view mode.</p>
+<p><figure markdown="span">
+  <img alt="The template in view mode with a Changes saved successfully message at the top right" src="../../../assets/workflow-templates/saved-toast.webp" />
+  <figcaption>After you save, the template is back in view mode.</figcaption>
+</figure></p>
+</li>
+</ol>
+<h2 id="next">Next<a class="headerlink" href="#next" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../phase-permissions/">Set phase permissions</a></li>
+<li><a href="../phases-and-assignees/">Phases, assignees and actions</a></li>
+</ul>
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+                
+  
+  
+  
+  
+  
+  
+  
+  <section class="adaptify-support" aria-label="Support">
+    
+    <div class="adaptify-feedback">
+      <p class="adaptify-feedback__q">Was this page helpful?</p>
+      <a class="md-button" target="_blank" rel="noopener" href="https://github.com/AshNaikAdaptify/adaptify-docs/issues/new?labels=docs&title=%5BDocs%20feedback%5D%20Create%20a%20workflow%20template%20%28helpful%29&body=Page%3A%20Create%20a%20workflow%20template%0APath%3A%20/admin/workflow-templates/create/%0ASource%3A%20docs/admin/workflow-templates/create.md%0A%0A%2A%2AWhat%20helped%20you%20most%3F%2A%2A%0A%0A%2A%2AAnything%20we%20could%20still%20improve%3F%2A%2A%0A">&#128077; Yes</a>
+      <a class="md-button" target="_blank" rel="noopener" href="https://github.com/AshNaikAdaptify/adaptify-docs/issues/new?labels=docs&title=%5BDocs%20feedback%5D%20Create%20a%20workflow%20template%20%28needs%20work%29&body=Page%3A%20Create%20a%20workflow%20template%0APath%3A%20/admin/workflow-templates/create/%0ASource%3A%20docs/admin/workflow-templates/create.md%0A%0A%2A%2AWhat%20was%20missing%20or%20unclear%3F%2A%2A%0A%0A%2A%2AWhat%20were%20you%20trying%20to%20do%3F%2A%2A%0A%0A%2A%2ASuggested%20fix%20%28optional%29%3A%2A%2A%0A">&#128078; No</a>
+    </div>
+    
+    <div class="adaptify-support__links">
+      
+      <a target="_blank" rel="noopener" href="https://github.com/AshNaikAdaptify/adaptify-docs/issues/new?labels=docs&title=%5BDocs%20problem%5D%20Create%20a%20workflow%20template&body=Page%3A%20Create%20a%20workflow%20template%0APath%3A%20/admin/workflow-templates/create/%0ASource%3A%20docs/admin/workflow-templates/create.md%0A%0A%2A%2AWhat%20is%20wrong%20on%20this%20page%3F%2A%2A%0A%0A%2A%2AWhere%20on%20the%20page%20%28heading%20or%20step%29%3F%2A%2A%0A%0A%2A%2AWhat%20did%20you%20expect%3F%2A%2A%0A">Report a problem with this page</a>
+      
+      
+    </div>
+  </section>
+  
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: Workflow templates">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Workflow templates
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../phases-and-assignees/" class="md-footer__link md-footer__link--next" aria-label="Next: Phases, assignees and actions">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Phases, assignees and actions
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.indexes", "navigation.footer", "toc.follow", "search.suggest", "search.highlight"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+  <script id="adaptify-page" type="application/json">{"md": "# Create a workflow template\n\nBuild a template in **Draft**, add its phases, choose the kind of assignee for each one, and connect the phases. Then set its [phase permissions](phase-permissions.md).\n\nSketch your process first: the phases, who acts in each one, where a rejection should go and what each phase may do. Then building the template goes quickly. Plan these:\n\n- The phase names and their order.\n- Which phases review or approve.\n- The kind of assignee for each phase.\n- Where a rejection should send the work back.\n\nIf you plan to use **User group** or **Specific people**, make sure the right user groups exist and have access to the product.\n\n!!! warning \"TODO verify\"\n    Where user groups are set up, and what makes a member \"assignable\", has not been checked. Confirm the path and add it here.\n\n## Create the template\n\nStart with a name, a short description and a **Category**. Leave **Status** on **Draft** while you build.\n\n1. In **System Administration**, open the **Workflow definition** card. On the **Workflow templates** page, select **+ New template**. The **Create workflow** dialog opens.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![The empty Create workflow dialog, with Workflow name, Description, Category and Status](../../assets/workflow-templates/create-dialog-empty.webp)\n      \u003cfigcaption\u003eThe \u003cstrong\u003eCreate workflow\u003c/strong\u003e dialog. \u003cstrong\u003eStatus\u003c/strong\u003e starts as \u003cstrong\u003eDraft\u003c/strong\u003e, and \u003cstrong\u003eCreate\u003c/strong\u003e stays disabled until every field is filled.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n2. Fill in the fields. All four are required.\n    - **Workflow name**, for example \"Credit Approval\".\n    - **Description**. Say what the workflow is for.\n    - **Category**. Choose **Clause Extraction**, **Form**, **Rate** or **Rule**. You can type to filter the list.\n    - **Status**. Leave it on **Draft** while you build.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![The Category list open in the Create workflow dialog, with Clause Extraction, Form, Rate and Rule](../../assets/workflow-templates/create-category-options.webp)\n      \u003cfigcaption\u003eOpen \u003cstrong\u003eCategory\u003c/strong\u003e and choose the kind of work this template is for.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n3. Select **Create**. The dialog closes and the new template appears in the list, with **Draft** status and the phases **Select, End**.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![The Workflow templates list after creating a template, showing the new template as Draft with phases Select, End](../../assets/workflow-templates/list-after-create.webp)\n      \u003cfigcaption\u003eThe new template is in the list as \u003cstrong\u003eDraft\u003c/strong\u003e, with two phases: \u003cstrong\u003eSelect\u003c/strong\u003e and \u003cstrong\u003eEnd\u003c/strong\u003e.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n## Open the template and edit it\n\n4. Select the new row. The template page shows the name with a **Draft** badge, the description, **CATEGORY** and **ASSIGNED PROJECTS**, plus **Delete** and **Edit**. It has two tabs: **Phases** and **Phase permissions**.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![A new template\u0027s page, with Delete and Edit buttons and a Business phases list with Select and End](../../assets/workflow-templates/template-detail-new.webp)\n      \u003cfigcaption\u003eEvery new template starts with a \u003cstrong\u003eSelect\u003c/strong\u003e phase (Data entry) and an \u003cstrong\u003eEnd\u003c/strong\u003e phase (Finalize).\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n5. Select **Edit**. **Cancel** and **Save changes** appear at the top. You can now change the name, description, **Status** and **Category**, and **+ Add phase** appears next to **Business phases**.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![A template in Edit mode, with Cancel, Save changes, editable fields and Add phase](../../assets/workflow-templates/template-edit-mode.webp)\n      \u003cfigcaption\u003eIn Edit mode, the header shows \u003cstrong\u003eCancel\u003c/strong\u003e and \u003cstrong\u003eSave changes\u003c/strong\u003e.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n## Set up the first phase\n\nPhases are the steps of your process. Rename the first phase and choose its type and assignee. You pick the *kind* of person here. You don\u0027t name anyone. The actual people are chosen each time a project is created.\n\n6. In **Business phases**, select the first phase. Under **Phase details**:\n    - **Phase name**: rename it to suit your process, for example **Draft**.\n    - **Phase type**: choose one of **Approve**, **Data Entry**, **Finalize**, **Review** or **Sub-Flow**. For a starting step, choose **Data Entry**.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![The Phase type list open, with Approve, Data Entry, Finalize, Review and Sub-Flow](../../assets/workflow-templates/phase-type-options.webp)\n      \u003cfigcaption\u003eOpen \u003cstrong\u003ePhase type\u003c/strong\u003e to choose the kind of step. The list has a search box.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n7. Under **Assignment**, open **Assign to** and choose the kind of assignee, for example **Project initiator**.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![The first phase renamed Draft with Phase type Data Entry and Assign to set to Project initiator](../../assets/workflow-templates/first-phase-assignment.webp)\n      \u003cfigcaption\u003eThe first phase, renamed \u003cstrong\u003eDraft\u003c/strong\u003e, with \u003cstrong\u003eAssign to\u003c/strong\u003e set to \u003cstrong\u003eProject initiator\u003c/strong\u003e.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\nSee [Phases, assignees and actions](phases-and-assignees.md) for what each **Assign to** option means.\n\n## Add the remaining phases\n\nAdd the steps you need. Each new phase lands just before **End**.\n\n8. Select **+ Add phase**. In the **Add business phase** dialog:\n    - Enter a **Phase name**, for example **Peer Review**.\n    - Choose a **Phase type**: **Review** (the default), **Approve** or **Sub-Flow**.\n    - Select **Add phase**. The button stays disabled until you enter a name.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![The Add business phase dialog with Peer Review entered and the Review type selected](../../assets/workflow-templates/add-phase-dialog.webp)\n      \u003cfigcaption\u003eIn \u003cstrong\u003eAdd business phase\u003c/strong\u003e, name the phase and choose its type.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n9. With the new phase selected, choose **Assign to**, for example **User group**.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![Peer Review phase with Assign to set to User group, showing all four Assign to options](../../assets/workflow-templates/assign-to-options.webp)\n      \u003cfigcaption\u003eEach option has a short description. The info box explains that the person who creates the project picks the actual group or people.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n10. Repeat steps 8 and 9 for each remaining step. For example, add **Manager Approval** with type **Approve** and **Assign to** set to **Specific people**.\n\nNew phases go in just before **End**. In this example the order is **Draft**, **Peer Review**, **Manager Approval**, **End**. To remove a phase you added, use its delete icon. The icon is disabled on the first phase and on **End**.\n\n!!! warning \"TODO verify\"\n    No way to reorder phases has been seen. Confirm whether you can.\n\n11. Assigning **Specific people**? Two more settings appear: **Decision policy** (**All** or **Any**) and **Execution option** (**Parallel** or **Sequential**). They start as **All** and **Sequential**.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![Manager Approval with Specific people selected and the Decision policy and Execution option settings showing](../../assets/workflow-templates/specific-people-options.webp)\n      \u003cfigcaption\u003e\u003cstrong\u003eDecision policy\u003c/strong\u003e and \u003cstrong\u003eExecution option\u003c/strong\u003e appear when \u003cstrong\u003eAssign to\u003c/strong\u003e is \u003cstrong\u003eSpecific people\u003c/strong\u003e.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n    !!! warning \"TODO verify\"\n        Confirm what **Decision policy** and **Execution option** do at runtime, and add a plain description here.\n\n## Connect the phases\n\nTell **Submit** where to go next, and tell **Reject** where to send work back.\n\n12. For each phase, scroll to **Actions**. Each action has an **Action type** and a **Next phase**.\n    - **Data Entry** phases have **Submit** only.\n    - **Review** and **Approve** phases have **Submit** and **Reject**.\n    - **Submit** needs a **Next phase**. **Reject** is optional.\n    - **Next phase** lists the other phases, so a phase can\u0027t lead to itself.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![The Next phase list open for Submit, listing the other phases and End](../../assets/workflow-templates/next-phase-options.webp)\n      \u003cfigcaption\u003eOpen \u003cstrong\u003eNext phase\u003c/strong\u003e to choose where \u003cstrong\u003eSubmit\u003c/strong\u003e or \u003cstrong\u003eReject\u003c/strong\u003e sends the work.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n13. Set every transition. In this example:\n\n    | Phase | **Submit** goes to | **Reject** goes to |\n    |---|---|---|\n    | **Draft** | **Peer Review** | None |\n    | **Peer Review** | **Manager Approval** | **Draft** |\n    | **Manager Approval** | **End** | **Peer Review** |\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![Peer Review actions: Submit goes to Manager Approval and Reject goes to Draft](../../assets/workflow-templates/review-phase-actions.webp)\n      \u003cfigcaption\u003e\u003cstrong\u003ePeer Review\u003c/strong\u003e: \u003cstrong\u003eSubmit\u003c/strong\u003e goes to \u003cstrong\u003eManager Approval\u003c/strong\u003e, and \u003cstrong\u003eReject\u003c/strong\u003e sends the work back to \u003cstrong\u003eDraft\u003c/strong\u003e.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n    Check every phase, including the first. Make sure each **Submit** leads where you intend.\n\n    !!! warning \"Set the first phase\u0027s Next phase\"\n        A new template\u0027s first phase starts with **Submit** going to **End**. Point it at your next phase so the work goes through every review.\n\n## Allow sub-flows (optional)\n\nWant assignees to start related work during a phase? Pick the other templates they can use as sub-projects.\n\n14. In **Allowed sub-flows**, choose one or more other templates. The card says: \"Assignees can manually create sub-projects using these workflows during this phase.\" If you choose none, the card reads \"No sub-flows configured\".\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![The Allowed sub-flows list open, showing the other templates](../../assets/workflow-templates/allowed-sub-flows.webp)\n      \u003cfigcaption\u003e\u003cstrong\u003eAllowed sub-flows\u003c/strong\u003e lists your other templates. Assignees can create sub-projects from them while this phase is active.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n    !!! warning \"TODO verify\"\n        How assignees start a sub-project at runtime, and how a **Sub-Flow** phase type differs from **Allowed sub-flows**, has not been checked.\n\n## Save\n\n15. Select **Save changes**. A green \"Changes saved successfully\" message appears and the page returns to view mode.\n\n    \u003cfigure markdown=\"span\"\u003e\n      ![The template in view mode with a Changes saved successfully message at the top right](../../assets/workflow-templates/saved-toast.webp)\n      \u003cfigcaption\u003eAfter you save, the template is back in view mode.\u003c/figcaption\u003e\n    \u003c/figure\u003e\n\n## Next\n\n- [Set phase permissions](phase-permissions.md)\n- [Phases, assignees and actions](phases-and-assignees.md)\n", "src": "admin/workflow-templates/create.md", "title": "Create a workflow template"}</script>
+  
+      <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../../javascripts/features.js"></script>
+      
+    
+
+  </body>
+</html>

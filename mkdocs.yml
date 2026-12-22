@@ -33,6 +33,7 @@ plugins:
   - redirects:
       redirect_maps:
         workbench/projects.md: workbench/create-project/index.md  # retired in PR #22
+        admin/oneview-projects-and-access.md: admin/filing-groups.md  # renamed: Filing groups
       # The other four land in the content PR that retires each old page.
       # Never add one while that source file still exists. Assets are not redirected.
       # product-vault/product-import/index.md: product-vault/bring-in-a-product.md
@@ -131,7 +132,16 @@ nav:
   - Reports:
       - reports/index.md
   - Administration:
-      - OneView projects and access: admin/oneview-projects-and-access.md
+      - admin/index.md
+      - User access and assignment: admin/user-access-and-assignment.md
+      - Filing groups: admin/filing-groups.md
+      - MyCircular settings: admin/mycircular-settings.md
+      - Accounts and tenants: admin/accounts-and-tenants.md
+      - Roles and permissions: admin/roles-and-permissions.md
+      - Lists, fields, and supporting documents: admin/lists-fields-and-supporting-documents.md
+      - SERFF and reference data: admin/serff-and-reference.md
+      - Templates and operations: admin/templates-and-operations.md
+      - Preferences: admin/preferences.md
   - Reference:
       - reference/index.md
       - Glossary: reference/glossary.md

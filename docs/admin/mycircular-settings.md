@@ -25,8 +25,6 @@ The intro reads "A new circular that meets a company's automation gets that comp
 
 The list has a **Company** filter (**All companies**), an **Automation name** search (**Name contains**), and **New automation**. Columns: **COMPANY**, **NAME**, **OWNER**, **CREATED DATE**, **MODIFIED DATE**, **ACTIVE**.
 
-List, new-automation, and add-condition screenshots are not published here because they show a company name that cannot appear in these docs. The steps below follow the flow notes.
-
 ### Create or open an automation
 
 1. Select **New automation**, or select an existing automation row.
@@ -39,12 +37,12 @@ List, new-automation, and add-condition screenshots are not published here becau
 
 <figure markdown="span">
   ![Lower part of a MyCircular automation, with company requirements, filing info, tasks, and comments](../assets/admin/mycircular-automation-detail.webp)
-  <figcaption>An automation can set company requirements, filing info, tasks, and comments. This view is the lower part of an existing automation.</figcaption>
+  <figcaption>An automation can set company requirements, filing info, tasks, and comments.</figcaption>
 </figure>
 
 A circular meets the automation when it is of a condition's bureau and line of business (`*` means any) and passes its rows. The company's first active automation a circular meets is the one that runs.
 
-The Bureau dropdown in this capture listed 25 options, including AAIS, ISO, NCCI, and WSRB. Nothing was saved.
+The Bureau list includes options such as AAIS, ISO, NCCI, and WSRB.
 
 ## MyCircular subscriptions
 
@@ -67,9 +65,7 @@ Select a company row.
   <figcaption>A company page has <strong>Subscriptions</strong> and <strong>Activities</strong>. The subscriptions grid is line of business by state. A company still in MyCircular (MCA) is read only.</figcaption>
 </figure>
 
-On a company that has moved over, the capture showed **Copy from a company**, **Cancel**, and **Save subscriptions**. **Save subscriptions** stays disabled until a change. The subscriptions tab has a bureau list, a line-of-business by state grid, **Chosen** / **All lines**, and **Select all shown**.
-
-The screenshot of a moved-over company is not published here because it shows a company name that cannot appear in these docs.
+On a company that has moved over, the page has **Copy from a company**, **Cancel**, and **Save subscriptions**. **Save subscriptions** stays disabled until a change. The subscriptions tab has a bureau list, a line-of-business by state grid, **Chosen** / **All lines**, and **Select all shown**.
 
 ### Activities
 
@@ -80,16 +76,14 @@ Open the **Activities** tab. Helper text: "The choices of the Activity list when
   <figcaption>The <strong>Activities</strong> tab lists the Activity choices for tasks on that company's circulars.</figcaption>
 </figure>
 
-Nothing was saved in this capture.
-
 ## MyCircular imports
 
 1. Open [System Administration](index.md).
 2. Select **MyCircular imports**.
 
 <figure markdown="span">
-  ![MyCircular imports upload form and empty Uploads list](../assets/admin/mycircular-imports.webp)
-  <figcaption><strong>MyCircular imports</strong> has <strong>Choose file</strong>, <strong>Check only (write nothing)</strong>, and <strong>Upload</strong>. This tenant had no uploads yet.</figcaption>
+  ![MyCircular imports upload form and Uploads list](../assets/admin/mycircular-imports.webp)
+  <figcaption><strong>MyCircular imports</strong> has <strong>Choose file</strong>, <strong>Check only (write nothing)</strong>, and <strong>Upload</strong>.</figcaption>
 </figure>
 
 1. Select **Choose file**. The control accepts an Excel workbook (`.xlsx`), up to 20 MB.
@@ -98,7 +92,7 @@ Nothing was saved in this capture.
 
 The first row must hold the headers named on the page. Names (state, line of business, type, status, bureau) must be MyCircular's. A circular that is already there is skipped, never changed. One circular per row, one state per row.
 
-This capture had **Uploads 0** and "No uploads yet." Nothing was uploaded.
+When there are no uploads, **Uploads** reads "No uploads yet."
 
 <!-- TODO verify: MyCircular import results, including a check-only run, a successful upload, and error states. No uploads existed in this tenant, and nothing was uploaded. -->
 

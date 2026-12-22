@@ -12,7 +12,7 @@ video: ""
 
 **Filing groups** is the Filing settings area. People in no group see all of the company's filing records; people in groups see only those groups, one at a time.
 
-Visible labels now say **filing group**, including the list heading, **New filing group**, and the members helper. The path is still `/settings/oneview-projects`.
+The list heading is **Filing groups**. The add button is **New filing group**. The page path is `/settings/oneview-projects`.
 
 OneView subscriptions are not configured on this page. Each group belongs to a company. That company is the control shown here.
 
@@ -37,8 +37,6 @@ The **COMPANY** column has a filter control on the header.
 2. Tick one or more companies.
 3. Select **OK**, or **Reset**.
 
-The company filter was opened in this capture and not applied. The screenshot of the open filter is not published here because it shows company names that cannot appear in these docs.
-
 ## Create a filing group
 
 1. Select **New filing group**.
@@ -58,8 +56,6 @@ Empty conditions: "No conditions: the group covers all of the company's filings.
 
 Members helper: "Anyone in no filing group of this company sees all of its filings."
 
-The **Company** dropdown on **New filing group** was opened in this capture. That screenshot is not published here because it shows company names that cannot appear in these docs.
-
 ## Add a condition
 
 1. Select **Add condition**.
@@ -68,22 +64,18 @@ The **Company** dropdown on **New filing group** was opened in this capture. Tha
 
 <figure markdown="span">
   ![Add condition row with Field list open](../assets/admin/filing-groups-condition.webp)
-  <figcaption>A condition row has <strong>Field</strong>, <strong>Operator</strong>, <strong>Values (any of)</strong>, and <strong>Remove</strong>. The Field list still includes <strong>Project name</strong> and <strong>Project number</strong>.</figcaption>
+  <figcaption>A condition row has <strong>Field</strong>, <strong>Operator</strong>, <strong>Values (any of)</strong>, and <strong>Remove</strong>. The Field list includes <strong>Project name</strong> and <strong>Project number</strong>.</figcaption>
 </figure>
 
-Fields visible in this capture include **Line of business**, **NB eff date**, **Project name**, **Project number**, **RB eff date**, **Reviewer**, and **SERFF #**. The Field list still uses the word Project for those two fields.
+The Field list includes **Line of business**, **NB eff date**, **Project name**, **Project number**, **RB eff date**, **Reviewer**, and **SERFF #**. **Project name** and **Project number** still use the word Project.
 
 <!-- TODO verify: the full Field list on a filing group condition. This capture shows part of the list. -->
 
 ## Open an existing filing group
 
-Select a filing group row. The detail page has **Cancel**, **Delete**, and **Save**. **Company** is read-only; **Name** is editable. Conditions on an existing group use **Values (none of)** in the capture. Members use the same "People in this group" picker.
-
-The screenshot of an existing group is not published here because it shows a company name that cannot appear in these docs.
+Select a filing group row. The detail page has **Cancel**, **Delete**, and **Save**. **Company** is read-only; **Name** is editable. On an existing group, the conditions table uses **Values (none of)**. Members use the same "People in this group" picker.
 
 <!-- TODO verify: how a person who belongs to two filing groups switches between them. The list intro says people in groups see those groups, one at a time. -->
-
-Nothing was saved in this capture, so this page does not describe what happens after **Save** or **Delete**.
 
 ## Next
 

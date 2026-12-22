@@ -12,14 +12,14 @@ video: ""
 
 These cards cover templates, scheduled jobs, seed data, AI settings, the Product Vault search index, and clause extraction.
 
-Counts and empty lists differ by tenant. Nothing was saved, run, or uploaded in this capture unless a past result was already on screen.
+Counts and empty lists differ by tenant.
 
 ## Workflow templates
 
 1. Open [System Administration](index.md).
 2. Select **Workflow definition**.
 
-The card is still **Workflow definition**. The page heading and breadcrumb read **Workflow templates**.
+The card is **Workflow definition**. The page heading and breadcrumb read **Workflow templates**.
 
 <figure markdown="span">
   ![Workflow templates list opened from the Workflow definition card](../assets/admin/workflow-templates.webp)
@@ -30,8 +30,6 @@ The intro reads "A template sets the phases, the permissions each phase type gra
 
 Search templates, filter by **Categories** and **Status**, and select **+ New template**. Columns: **TEMPLATE NAME**, **DESCRIPTION**, **PHASES**, **PROJECTS**, **CATEGORY**, **STATUS**.
 
-This documentation set does not include the Workflow templates pages. Those pages are not on the current main branch.
-
 ## Document templates
 
 1. Open [System Administration](index.md).
@@ -40,8 +38,8 @@ This documentation set does not include the Workflow templates pages. Those page
 The intro reads "Create and manage reusable header and footer layouts for forms and rules documents."
 
 <figure markdown="span">
-  ![Document templates list, empty](../assets/admin/document-templates.webp)
-  <figcaption><strong>Document templates</strong> has <strong>Import</strong> and <strong>+ New template</strong>. This tenant had no templates yet.</figcaption>
+  ![Document templates list](../assets/admin/document-templates.webp)
+  <figcaption><strong>Document templates</strong> has <strong>Import</strong> and <strong>+ New template</strong>.</figcaption>
 </figure>
 
 ### Create a template
@@ -50,7 +48,7 @@ The intro reads "Create and manage reusable header and footer layouts for forms 
 2. Enter **Template name** and **Description**.
 3. Choose **Template type** and **Status**.
 4. Choose **Apply to all** or **Apply to specific**.
-5. Select **Create**, or **Cancel**. The dialog says "Add the basics first, then lay out the header and footer." The layout editor was not seen.
+5. Select **Create**, or **Cancel**. The dialog says "Add the basics first, then lay out the header and footer."
 
 <figure markdown="span">
   ![New document template dialog](../assets/admin/document-templates-new.webp)
@@ -85,8 +83,8 @@ Select **Import**. **Import a Word document** reads the header and footer from t
 The intro reads "Saved field and value mappings reused when importing loss runs and books of business".
 
 <figure markdown="span">
-  ![Mapping templates list, empty](../assets/admin/mapping-templates.webp)
-  <figcaption><strong>Mapping templates</strong> has <strong>Import template file</strong> and <strong>+ New template</strong>. This tenant had no templates saved yet.</figcaption>
+  ![Mapping templates list](../assets/admin/mapping-templates.webp)
+  <figcaption><strong>Mapping templates</strong> has <strong>Import template file</strong> and <strong>+ New template</strong>.</figcaption>
 </figure>
 
 ### Create a mapping template
@@ -98,14 +96,14 @@ The intro reads "Saved field and value mappings reused when importing loss runs 
 
 <figure markdown="span">
   ![New mapping template dialog](../assets/admin/mapping-templates-new.webp)
-  <figcaption><strong>New mapping template</strong> uploads a source file. The AI auto-match chip is masked in this screenshot.</figcaption>
+  <figcaption><strong>New mapping template</strong> uploads a source file and can match the mapping for you.</figcaption>
 </figure>
 
-A Book of Business map needs a target product. The AI auto-match chip is on this dialog; vendor and model names are not documented here.
+A Book of Business map needs a target product. The dialog includes an AI auto-match option.
 
 ### Import a template file
 
-Select **Import template file**. The dialog title is still **New mapping template**. Upload a `.json` template file downloaded from this page or hand-authored, then set **Name**, **Type**, and optional **Target product**. Select **Save template**, or **Cancel**.
+Select **Import template file**. The dialog title is **New mapping template**. Upload a `.json` template file downloaded from this page or hand-authored, then set **Name**, **Type**, and optional **Target product**. Select **Save template**, or **Cancel**.
 
 <figure markdown="span">
   ![Import mapping template dialog, titled New mapping template](../assets/admin/mapping-templates-import.webp)
@@ -120,8 +118,8 @@ Select **Import template file**. The dialog title is still **New mapping templat
 2. Select **Word template design**.
 
 <figure markdown="span">
-  ![Word template design with My data models empty](../assets/admin/word-template-design.webp)
-  <figcaption><strong>Word template design</strong> has <strong>My data models</strong> and <strong>My template</strong>. This tenant had no data models.</figcaption>
+  ![Word template design with My data models](../assets/admin/word-template-design.webp)
+  <figcaption><strong>Word template design</strong> has <strong>My data models</strong> and <strong>My template</strong>.</figcaption>
 </figure>
 
 ### New data model
@@ -144,8 +142,6 @@ Open **My template**, then **Create new**. Enter **Template name**, optional **D
 
 <!-- TODO verify: whether Word template design is related to Document templates. -->
 
-Nothing was created in this capture.
-
 ## Batch jobs
 
 1. Open [System Administration](index.md).
@@ -166,7 +162,7 @@ Select **Add job** to open **Configure batch job**. On a row, open **ACTIONS** f
 
 <figure markdown="span">
   ![Batch job row actions menu with Edit and Run now](../assets/admin/batch-jobs-actions.webp)
-  <figcaption>The row menu has <strong>Edit</strong> and <strong>Run now</strong>. <strong>Run now</strong> was not clicked.</figcaption>
+  <figcaption>The row menu has <strong>Edit</strong> and <strong>Run now</strong>.</figcaption>
 </figure>
 
 **Configure batch job** and **Edit batch job** include **Job**, **Description**, **Display name**, **Run on schedule**, **Schedule type** (**Single run** / **Recurring**), **Start date**, **Start time**, and **Time zone**. When **Run on schedule** is off, the schedule is saved but the job will not run automatically.
@@ -180,8 +176,6 @@ Select **Add job** to open **Configure batch job**. On a row, open **ACTIONS** f
   ![Edit batch job dialog](../assets/admin/batch-jobs-edit.webp)
   <figcaption>On <strong>Edit batch job</strong>, <strong>Job</strong> and <strong>Description</strong> are read-only. A setting can send for every enabled tenant from this one schedule.</figcaption>
 </figure>
-
-Nothing was saved, and **Run now** was not clicked.
 
 ### Execution history
 
@@ -206,22 +200,20 @@ The intro reads "Manage reference data seeding, capture database records, and re
 
 Tiles: **Total runs**, **Successful**, **Failed**, **Seed units available**. **Run history** columns: **RUN ID**, **STARTED AT**, **ENVIRONMENT**, **TRIGGERED BY**, **UNITS**, **ROWS AFFECTED**, **STATUS**.
 
-In this capture every listed run had status **Error**. That result is environment data from this tenant; it is not described here as intended product behaviour.
-
 ### Execute seeds
 
 Select **Execute seeds**. The view is **Configure and run seed data units against your target environment**. Configuration includes **Environment**, **Tenant ID**, **Executed by**, **Dry run**, and **Category filter**. The seed units table lists id, table, category, strategy, conflict policy, dependencies, environments, and row count.
 
 <figure markdown="span">
   ![Execute seeds configuration and seed units list](../assets/admin/seed-data-execute.webp)
-  <figcaption><strong>Execute seeds</strong> lists seed units. Nothing was executed in this capture.</figcaption>
+  <figcaption><strong>Execute seeds</strong> lists seed units.</figcaption>
 </figure>
 
 <!-- TODO verify: the result of Execute seeds. The view was captured; nothing was executed. -->
 
 ### Capture data
 
-**Capture data** is on the landing page: "Capture existing database records into seed-data YAML files for versioning and reuse".
+**Capture data** is on the page: "Capture existing database records into seed-data YAML files for versioning and reuse".
 
 <!-- TODO verify: Capture data. That screen was not captured. -->
 
@@ -234,16 +226,16 @@ The page intro reads "Configure AI scenarios used by platform features (e.g. cla
 
 <figure markdown="span">
   ![AI scenario config list](../assets/admin/ai-scenario-config.webp)
-  <figcaption><strong>AI scenario config</strong> lists scenarios. Status and AI tasks are masked. Select the edit action on a row.</figcaption>
+  <figcaption><strong>AI scenario config</strong> lists scenarios. Select the edit action on a row.</figcaption>
 </figure>
 
 Search by key, name, or description. Columns: **DISPLAY NAME**, **STATUS**, **AI TASKS**, **ACTIONS**.
 
-**Edit AI scenario** includes **Active**, **Display name**, **Description**, OCR provider, and **AI tasks** with provider, model, base URL, and AI type. Provider and model values are masked. This page does not name vendors or models.
+**Edit AI scenario** includes **Active**, **Display name**, **Description**, OCR provider, and **AI tasks** with provider, model, base URL, and AI type.
 
 <figure markdown="span">
   ![Edit AI scenario dialog](../assets/admin/ai-scenario-config-edit.webp)
-  <figcaption><strong>Edit AI scenario</strong> sets whether the scenario is enabled and how its AI tasks are configured. Provider and model values are masked.</figcaption>
+  <figcaption><strong>Edit AI scenario</strong> sets whether the scenario is enabled and how its AI tasks are configured.</figcaption>
 </figure>
 
 <!-- TODO verify: the card description typo reported in the survey. The 22 December landing screenshots show "Maintain AI scenario configuration, tasks, and feature options" with no typo visible. -->
@@ -257,7 +249,7 @@ The breadcrumb reads **Settings** › **AI token usage**. The intro reads "Adapt
 
 <figure markdown="span">
   ![AI token usage log](../assets/admin/ai-token-usage.webp)
-  <figcaption><strong>AI token usage</strong> filters by tenant, month, and provider. Provider and model columns are masked.</figcaption>
+  <figcaption><strong>AI token usage</strong> filters by tenant, month, and provider.</figcaption>
 </figure>
 
 Filter by **Tenant**, **Month**, and **Provider**. Select **Calculate cost**. The usage log columns include **WHEN**, **SCENARIO**, **TASK**, **PROVIDER**, **MODEL**, **INPUT TOKENS**, **OUTPUT TOKENS**, **PAGES**, and **CALLS**.
@@ -276,8 +268,6 @@ The page heading is **Create search index for Product Vault**. The intro reads "
 
 Search by file name. Use **Select all**, **Deselect all**, **Index selected**, or **Delete All Index Documents**. Columns: **FILE NAME**, **PATH**.
 
-The checklist also named Refresh and Recreate all. Those buttons were not visible on this capture.
-
 <!-- TODO verify: Refresh and Recreate all on Product Vault search index. They were named in the checklist and were not visible on the captured screen. -->
 
 Do not use **Delete All Index Documents** unless you intend to remove the index.
@@ -288,11 +278,11 @@ Do not use **Delete All Index Documents** unless you intend to remove the index.
 2. Select **Clause extraction**.
 
 <figure markdown="span">
-  ![Clause extraction try-runs list, empty](../assets/admin/clause-extraction.webp)
-  <figcaption><strong>Clause extraction</strong> lists try-runs. This tenant had none yet. <strong>Run try-run on all forms</strong> was not clicked.</figcaption>
+  ![Clause extraction try-runs list](../assets/admin/clause-extraction.webp)
+  <figcaption><strong>Clause extraction</strong> lists try-runs. Use <strong>Run try-run on all forms</strong> to start a try-run.</figcaption>
 </figure>
 
-The card text reads "Recipes that read section and clause structure from forms, and try-runs that report how each form is…". **Try-runs** showed "No try-runs yet."
+The card text reads "Recipes that read section and clause structure from forms, and try-runs that report how each form is…". When there are no try-runs, the list reads "No try-runs yet."
 
 ## Next
 

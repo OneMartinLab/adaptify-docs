@@ -14,14 +14,12 @@ Use the account menu at the top right for **Preferences** and **Logout**. **Pref
 ## Open the account menu
 
 1. Select your initials at the top right of the page.
-2. The menu shows the organization, then **Preferences**, **Switch tenant**, and **Logout**.
+2. The menu shows the organization, then **Preferences**, **Switch tenant**, and **Logout**. Some admin sessions also show **Switch back to Adaptify**.
 
 <figure markdown="span">
   ![Account menu with Preferences, Switch tenant, and Logout](../assets/admin/avatar-menu.webp)
-  <figcaption>Open your initials for <strong>Preferences</strong> and <strong>Logout</strong>. Name and email are masked. <strong>Switch tenant</strong> is admin-only.</figcaption>
+  <figcaption>Open your initials for <strong>Preferences</strong> and <strong>Logout</strong>. <strong>Switch tenant</strong> is admin-only.</figcaption>
 </figure>
-
-The capture report also lists **Switch back to Adaptify** on this menu for some admin sessions. That item is not visible on this screenshot.
 
 ## Open Preferences
 

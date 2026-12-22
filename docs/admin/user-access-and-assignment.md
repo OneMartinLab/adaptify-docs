@@ -12,7 +12,7 @@ video: ""
 
 **User access and assignment** is the User Settings area. Roles and record filters are granted to user groups. Direct grants on a user are exceptions.
 
-Group names, role names, and counts differ by tenant. The screens below are from the Adaptify super tenant on 22 December 2026.
+Group names, role names, and counts differ by tenant.
 
 ## Open User access and assignment
 
@@ -33,7 +33,7 @@ Group names, role names, and counts differ by tenant. The screens below are from
 - A user in no group can sign in but sees nothing. You can add them to groups later.
 - A direct grant is an exception, for when no group fits.
 
-The **User access and assignment** card still says "MGA / program record access". The record filter on a group has no MGA or Program field.
+The **User access and assignment** card says "MGA / program record access". The record filter on a group has no MGA or Program field.
 
 ## User groups
 
@@ -54,7 +54,7 @@ On the group:
 - **Effective access** shows the group member, grants and where they come from, products, and whether the group is assignable.
 - **Roles** is a checkbox list. Each role has a short description.
 
-Members, **Deactivate group**, **Delete group**, and **History** sit below the fold on the group page. Those controls were viewed; nothing was saved.
+Scroll for **Members**, **Deactivate group**, **Delete group**, and **History**.
 
 <!-- TODO verify: the members and History section of a group. The pack captured it, but the screenshot shows a company name that cannot be published, so this page describes the controls from the flow notes only. -->
 
@@ -78,9 +78,7 @@ Members, **Deactivate group**, **Delete group**, and **History** sit below the f
   <figcaption>Scroll for <strong>Assignment</strong>, <strong>Members</strong>, <strong>Cancel</strong>, and <strong>Save group</strong>.</figcaption>
 </figure>
 
-In this capture the roles list included Filing records admin, Filing records analyst, Filing records company admin, Filing records contributor, Filing records viewer, MyCircular admin, MyCircular analyst, MyCircular basic user, MyCircular company admin, MyCircular power plus user, MyCircular power user, MyCircular viewer, Organization Administrator, Product Development, Read Only User, and User administrator. **Super Admin** was not in that list. Role names and descriptions differ by tenant.
-
-Nothing was saved in this capture, so this page does not describe what happens after **Save group**.
+The roles list can include Filing records admin, Filing records analyst, Filing records company admin, Filing records contributor, Filing records viewer, MyCircular admin, MyCircular analyst, MyCircular basic user, MyCircular company admin, MyCircular power plus user, MyCircular power user, MyCircular viewer, Organization Administrator, Product Development, Read Only User, and User administrator. **Super Admin** is not in that list. Role names and descriptions differ by tenant.
 
 ## Users
 
@@ -111,8 +109,6 @@ Helper text: "Roles and record access come from user groups. A user in no group 
 
 <!-- TODO verify: what changes between Internal and External tenant user type. The dialog shows both options; the pack does not record the difference. -->
 
-Nothing was saved in this capture.
-
 ## Open a user
 
 The user page shows status, **Edit**, and **Actions**. The summary includes **TENANT USER TYPE**, **JOB TITLE**, **EMAIL**, **MANAGER**, **LAST ACTIVE**, **GROUPS**, and **DIRECT GRANTS**.
@@ -125,7 +121,7 @@ The user page shows status, **Edit**, and **Actions**. The summary includes **TE
 - **Group memberships**: **Add to group**, **Choose a group**, **Add**. Each membership shows the role and whether it is assignable, with **Remove**.
 - **Direct grants (exceptions)**: "Use a direct grant only when no group fits, such as temporary coverage. Each needs a reason, and an expiry date is recommended." Empty state: "No direct grants — all access comes from groups."
 
-**Actions** lists **Reset password**, **Make Super Admin**, and **Remove from tenant**. No deactivate action is shown on that menu.
+**Actions** lists **Reset password**, **Make Super Admin**, and **Remove from tenant**. That menu has no deactivate action.
 
 <figure markdown="span">
   ![User Actions menu with Reset password, Make Super Admin, and Remove from tenant](../assets/admin/user-access-user-actions.webp)
@@ -136,11 +132,9 @@ The user page shows status, **Edit**, and **Actions**. The summary includes **TE
 
 ## Give a user a direct grant
 
-The user page has an **Add a direct grant** form below the fold. The form fields were not visible in the screenshots.
+The user page has an **Add a direct grant** form below the direct grants list.
 
 <!-- TODO verify: Add a direct grant form fields. The capture report lists Role, Insurance type, LOB, Group, UW company, Product, Reason, Expires, and Add direct grant. Those fields were below the fold and were not captured. -->
-
-Nothing was saved, so this page does not describe the result of adding a grant, resetting a password, making a Super Admin, or removing a user from the tenant.
 
 ## Next
 

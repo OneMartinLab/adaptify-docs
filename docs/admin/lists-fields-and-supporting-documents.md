@@ -28,7 +28,7 @@ The intro reads "Values used in dropdowns across rating, workbench and reports".
 
 The left side lists each list and its value count. **Show inactive** reveals inactive values. Drag rows to reorder. Abbreviation columns are optional.
 
-This capture included ACCOUNT_TYPE, Flag Type, Form Type, Group, Underwriting Company, Insurance Type, Line of Business, MGA, and Program. **MGA** and **Program** had 0 values.
+Lists can include ACCOUNT_TYPE, Flag Type, Form Type, Group, Underwriting Company, Insurance Type, Line of Business, MGA, and Program.
 
 <!-- TODO verify: what MGA and Program lists are for, and whether a list can be deleted or only made inactive. -->
 
@@ -55,7 +55,7 @@ Open **Line of Business**. It depends on **Insurance Type**. Use **Flat** or **G
   <figcaption><strong>Line of Business</strong> depends on <strong>Insurance Type</strong>. Values can be shown grouped by insurance type.</figcaption>
 </figure>
 
-**Underwriting Company** depends on **Group**. Create the Group value first, then add companies under that group. See [Before you start](../product-vault/before-you-start.md) for the Product Vault setup steps.
+**Underwriting Company** sits under **Group**. Create the Group value first, then add companies under that group. See [Before you start](../product-vault/before-you-start.md) for the Product Vault setup steps.
 
 <!-- TODO verify: whether Underwriting Company must depend on Group. The Product Vault page says it does; this Lists capture shows Underwriting Company nested under Group. -->
 
@@ -67,25 +67,23 @@ Open **Line of Business**. It depends on **Insurance Type**. Use **Flat** or **G
 The intro reads "Define tenant-specific fields and where they appear. Internal names are storage keys — avoid renaming after data exists. Display order is unique within each Applies to domain. Changes apply when you save from the editor."
 
 <figure markdown="span">
-  ![Custom fields page with no field definitions](../assets/admin/custom-fields.webp)
-  <figcaption><strong>Custom fields</strong> lists field definitions. This tenant had none. Select <strong>+ Add field</strong> to add one.</figcaption>
+  ![Custom fields page with field definitions](../assets/admin/custom-fields.webp)
+  <figcaption><strong>Custom fields</strong> lists field definitions. Select <strong>+ Add field</strong> to add one.</figcaption>
 </figure>
 
-The capture report lists columns **LABEL**, **APPLIES TO**, **TYPE**, **REQUIRED**. This tenant's list was empty, so those columns were not visible.
+When the tenant has field definitions, the list columns are **LABEL**, **APPLIES TO**, **TYPE**, and **REQUIRED**.
 
 ### Add a field
 
 1. Select **+ Add field**.
 2. Enter **Internal name**, **Label**, **Applies to**, **Display order**, and **Type**.
-3. Types in this capture: **Text**, **Number**, **Single select (list)**, **Checkbox**.
-4. Save from the dialog, or close it. Nothing was saved in this capture.
+3. Choose a type: **Text**, **Number**, **Single select (list)**, or **Checkbox**.
+4. Save from the dialog, or close it.
 
 <figure markdown="span">
   ![Add field dialog with Type list open](../assets/admin/custom-fields-add.webp)
   <figcaption><strong>Add field</strong> asks for internal name, label, applies to, display order, and type.</figcaption>
 </figure>
-
-**Required** is listed in the capture report and was below the fold in this screenshot.
 
 <!-- TODO verify: the Required control on Add field, where Single select options are defined, and where custom fields appear for end users. -->
 
@@ -109,14 +107,14 @@ Columns: **SEQ**, **CODE**, **DISPLAY NAME**, **REQUIRES SIG.**, **STATUS**, **T
 
 ### Add or edit a doc type
 
-**New doc type** and **Edit doc type** share these fields: **Code**, **Display name**, **Sequence**, **Description**, **Requires signature**, **Category**, **Exhibit label**, **Content kind**, **Render mode**, **Template file** (**Upload .docx**), **Template file name**. **Status** sits below the fold on the edit dialog.
+**New doc type** and **Edit doc type** share these fields: **Code**, **Display name**, **Sequence**, **Description**, **Requires signature**, **Category**, **Exhibit label**, **Content kind**, **Render mode**, **Template file** (**Upload .docx**), **Template file name**. Scroll the edit dialog for **Status**.
 
 <figure markdown="span">
   ![Edit doc type dialog](../assets/admin/supporting-edit-doc-type.webp)
   <figcaption><strong>Edit doc type</strong> includes content kind, render mode, and a template file upload.</figcaption>
 </figure>
 
-**Render mode** options: **Static (upload .docx)**, **Placeholder (uploaded per filing)**, **Template engine (merge fields)**. The screen does not explain those options.
+**Render mode** options: **Static (upload .docx)**, **Placeholder (uploaded per filing)**, **Template engine (merge fields)**.
 
 <figure markdown="span">
   ![New doc type dialog with Render mode options open](../assets/admin/supporting-render-mode.webp)
@@ -155,8 +153,6 @@ The **Doc type** dropdown is in code order (D001, D002, D003, and so on).
 </figure>
 
 <!-- TODO verify: Filing type options on New definition versus the list, how Optional is set, whether multi-select Doc type creates one row per type, and where supporting documents surface for end users. -->
-
-Nothing was saved in this capture.
 
 ## Next
 

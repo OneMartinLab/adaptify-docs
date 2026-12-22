@@ -12,7 +12,7 @@ video: ""
 
 Use **SERFF updates** for customer filings kept in Adaptify. Use the SERFF and NAIC setting cards for reference data and the API type per state.
 
-Who can open these cards can differ by admin level. This capture is the Adaptify super tenant.
+Who can open these cards can differ by admin level.
 
 <!-- TODO verify: whether a tenant admin sees SERFF updates, SERFF type of insurance setting, SERFF integration, and NAIC group setting. -->
 
@@ -36,8 +36,6 @@ Tabs: **Daily check**, **PDF uploads**. The path is `/settings/oneview-uploads`.
 2. Review **Waiting for PDF**. Columns: **SERFF #**, **COMPANY**, **STATE**, **STATUS**, **CHANGED IN SERFF**, **CHECKED**. Use **Copy SERFF #s** or **Ignore** on a row.
 3. Open **Recent checks** and **Show more** if needed.
 
-Nothing was uploaded in this capture.
-
 <!-- TODO verify: what Ignore does on a Waiting for PDF row. -->
 
 ### PDF uploads
@@ -52,7 +50,7 @@ Open **PDF uploads**.
 1. Drop SERFF filing PDFs, or select **Browse files**. PDF, up to 40 MB each.
 2. Select **Upload**. Filings of companies not managed here yet are not applied.
 
-A past upload can show **Done with problems**. An expanded row can show "Not applied" with **Retry**. Uploader names are masked in the screenshot.
+A past upload can show **Done with problems**. An expanded row can show "Not applied" with **Retry**.
 
 ## SERFF type of insurance setting
 
@@ -65,8 +63,6 @@ A past upload can show **Done with problems**. An expanded row can show "Not app
 </figure>
 
 The intro reads "Load SERFF Type of Insurance reference data from the official PDF. The list below is read only." Search by type, sub-type, description, or NAIC line. Columns include **TYPE OF INSURANCE**, **SUB-TYPE OF INSURANCE**, **DESCRIPTION**, **NAIC ANNUAL STATEMENT LINE**, and **EFFECTIVE DATE**.
-
-Nothing was loaded in this capture.
 
 ## SERFF integration
 
@@ -82,15 +78,13 @@ The page heading is **SERFF integration configuration**. The intro reads "Config
 
 1. Select **Edit**.
 2. Select a state.
-3. Choose **API TYPE**. Options in this capture: **SOAP** and **RESTful**.
+3. Choose **API TYPE**: **SOAP** or **RESTful**.
 4. Select **Save changes**, or **Cancel**.
 
 <figure markdown="span">
   ![SERFF integration edit view with API type dropdown open](../assets/admin/serff-integration-edit.webp)
   <figcaption>In edit mode, choose <strong>SOAP</strong> or <strong>RESTful</strong> for the selected state.</figcaption>
 </figure>
-
-This page does not show credentials. Nothing was saved.
 
 ## NAIC group setting
 
@@ -103,8 +97,6 @@ This page does not show credentials. Nothing was saved.
 </figure>
 
 The intro reads "Load NAIC carrier group reference data from the official carrier list Excel file. The list below is read only." Search by company number, name, state, or status. Columns include **CO NO**, **GRP**, **COMPANY NAME**, **STATE**, **STATUS**, **STATEMENT TYPE**, **DATA YEAR**, **PUBLICATION DATE**, **SOURCE NAME**, and **ACTIVE IN LOV**.
-
-Nothing was loaded in this capture.
 
 ## Next
 

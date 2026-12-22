@@ -3,7 +3,7 @@ title: System Administration
 audience: internal
 goals:
   - Open System Administration and find the card for the task you need
-  - Know which cards this capture showed, and that the set can differ by admin level
+  - Know that the cards you see can differ by tenant and admin level
   - Open the page for User access and assignment, Filing groups, or MyCircular settings
 video: ""
 ---
@@ -20,7 +20,7 @@ video: ""
 
 <figure markdown="span">
   ![System Administration landing page with cards in one grid](../assets/admin/system-administration.webp)
-  <figcaption><strong>System Administration</strong> opens as one grid of cards, with no section headings. This capture is the Adaptify super tenant on 22 December 2026.</figcaption>
+  <figcaption><strong>System Administration</strong> opens as one grid of cards, with no section headings.</figcaption>
 </figure>
 
 <figure markdown="span">
@@ -32,11 +32,9 @@ The cards sit in one ungrouped grid. Counts, company names, and which cards appe
 
 <!-- TODO verify: which cards a tenant admin sees today. The super tenant saw 26 cards on 22 December 2026; a tenant admin saw 9 cards on 9 December 2026. A current tenant-admin capture was not in this pack. -->
 
-On 9 December 2026, a tenant admin saw these cards: Account management, Lists, Custom fields, Filing groups, User access and assignment, Workflow definition, Mapping templates, Document templates, and Supporting documents. The Account management card is no longer on the landing page in the 22 December capture.
-
 ## Find a card
 
-Use the card name on screen. The headings below are for this documentation only; they are not labels on the landing page.
+Use the card name on screen. The landing page has no section headings. The groups below are a guide to the cards.
 
 ### User access and assignment
 
@@ -44,7 +42,7 @@ Use the card name on screen. The headings below are for this documentation only;
 |---|---|
 | **User access and assignment** | Grant roles and record access through user groups, with direct grants as exceptions. See [User access and assignment](user-access-and-assignment.md). |
 
-The card text still says "Grant roles and MGA / program record access through user groups, with direct grants as exceptions". The record filter on a group uses **Insurance type**, **LOB**, **Group**, **UW company**, and **Product**. There is no MGA or Program field on that filter.
+The card text says "Grant roles and MGA / program record access through user groups, with direct grants as exceptions". The record filter on a group uses **Insurance type**, **LOB**, **Group**, **UW company**, and **Product**. There is no MGA or Program field on that filter.
 
 ### Filing groups
 
@@ -90,13 +88,13 @@ See [MyCircular settings](mycircular-settings.md).
 | **Product Vault search index** | [Templates and operations](templates-and-operations.md) |
 | **Clause extraction** | [Templates and operations](templates-and-operations.md) |
 
-There is no **Account management** card on this landing page. The Account management page still opens at `/settings/user-provisioning`. How an admin reaches that page from the product is not confirmed. See [Accounts and tenants](accounts-and-tenants.md).
+There is no **Account management** card on this landing page. See [Accounts and tenants](accounts-and-tenants.md).
 
 <!-- TODO verify: how an admin reaches the Account management page (/settings/user-provisioning) now that its card is gone. No link from Account provisioning to that page was seen. -->
 
-## Paths recorded in this capture
+## Card paths
 
-These paths were recorded with the cards. Use the card on the landing page; do not rely on a typed path unless you already have it.
+Open a card from the landing page. These are the paths for each card.
 
 | Card | Path |
 |---|---|

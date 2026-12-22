@@ -30,7 +30,7 @@ The intro reads "Define and manage user roles, responsibilities, and access patt
 
 Search with "Search roles by name, description, or permissions…". Select **+ Add role** to add a role. Select a row to open it.
 
-This capture listed Filing records and MyCircular roles, plus Organization Administrator, Product Development, Read Only User, User administrator, and Super Admin. The earlier OneView role names on the previous admin page are not the names on this list.
+The list can include Filing records and MyCircular roles, plus Organization Administrator, Product Development, Read Only User, User administrator, and Super Admin.
 
 ### Add a role
 
@@ -49,10 +49,8 @@ This capture listed Filing records and MyCircular roles, plus Organization Admin
 
 <figure markdown="span">
   ![Role detail with users assigned and permissions selected](../assets/admin/role-detail.webp)
-  <figcaption>A role page shows <strong>USERS ASSIGNED</strong>, <strong>PERMISSIONS SELECTED</strong>, <strong>Role information</strong>, and <strong>Users</strong>. <strong>Permissions</strong> starts below the fold. <strong>Save changes</strong> is at the top right.</figcaption>
+  <figcaption>A role page shows <strong>USERS ASSIGNED</strong>, <strong>PERMISSIONS SELECTED</strong>, <strong>Role information</strong>, and <strong>Users</strong>. Scroll for <strong>Permissions</strong>. <strong>Save changes</strong> is at the top right.</figcaption>
 </figure>
-
-Nothing was saved in this capture.
 
 ## Permission management
 
@@ -87,8 +85,6 @@ Search with "Search permissions by name or description…". Select **+ Add permi
 </figure>
 
 **Resources and actions** lists modules on the left and a tree of actions on the right.
-
-Nothing was saved in this capture.
 
 <!-- TODO verify: the permission → role → user group model in product terms. The screens show permissions on roles, and roles on user groups; the pack does not describe the full model. -->
 

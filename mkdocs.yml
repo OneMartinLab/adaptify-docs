@@ -114,6 +114,12 @@ nav:
       - Export filings: oneview/export.md
       - Forms and rate/rule libraries: oneview/libraries.md
       - OneView reports: oneview/reports.md
+  # Customer pages for companies with filing history and no IPLM subscription.
+  # Kept beside OneView, not under it: the live app labels these Filing records
+  # and MyCircular, and nesting them under OneView would leave an empty OneView
+  # section on the external site after internal pages are pruned.
+  - Filing records: filing-records/index.md
+  - MyCircular: mycircular/index.md
   - Rating:
       - How rating works: rating/index.md
       - Rating Catalog: rating-catalog/index.md

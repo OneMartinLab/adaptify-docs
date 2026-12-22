@@ -4,7 +4,6 @@ audience: internal
 goals:
   - Open Filing groups and read the list
   - Create a filing group with a company, conditions, and members
-  - Know that OneView subscriptions are not configured on this page
 video: ""
 ---
 
@@ -12,9 +11,9 @@ video: ""
 
 **Filing groups** is the Filing settings area. People in no group see all of the company's filing records; people in groups see only those groups, one at a time.
 
-The list heading is **Filing groups**. The add button is **New filing group**. The page path is `/settings/oneview-projects`.
+The list heading is **Filing groups**. The add button is **New filing group**.
 
-OneView subscriptions are not configured on this page. Each group belongs to a company. That company is the control shown here.
+Each group belongs to a company.
 
 ## Open Filing groups
 
@@ -67,7 +66,8 @@ Members helper: "Anyone in no filing group of this company sees all of its filin
   <figcaption>A condition row has <strong>Field</strong>, <strong>Operator</strong>, <strong>Values (any of)</strong>, and <strong>Remove</strong>. The Field list includes <strong>Project name</strong> and <strong>Project number</strong>.</figcaption>
 </figure>
 
-The Field list includes **Line of business**, **NB eff date**, **Project name**, **Project number**, **RB eff date**, **Reviewer**, and **SERFF #**. **Project name** and **Project number** still use the word Project.
+The Field list includes **Line of business**, **NB eff date**, **Project name**, **Project number**, **RB eff date**, **Reviewer**, and **SERFF #**.
+<!-- Project name and Project number still use the word Project. -->
 
 <!-- TODO verify: the full Field list on a filing group condition. This capture shows part of the list. -->
 

@@ -23,7 +23,7 @@ Who can open these cards can differ by admin level.
 
 The intro reads "SERFF filings for customers whose filings are kept in Adaptify. Check the day's SERFF export to see which PDFs to download, then upload them; a new SERFF # adds a filing, a known one updates it."
 
-Tabs: **Daily check**, **PDF uploads**. The path is `/settings/oneview-uploads`.
+Tabs: **Daily check**, **PDF uploads**.
 
 ### Daily check
 

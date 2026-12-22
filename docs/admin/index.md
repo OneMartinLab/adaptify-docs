@@ -28,7 +28,7 @@ video: ""
   <figcaption>Scroll the landing page to reach the remaining cards, including <strong>Seed data management</strong> and <strong>Product Vault search index</strong>.</figcaption>
 </figure>
 
-The cards sit in one ungrouped grid. Counts, company names, and which cards appear can differ by tenant and by admin level.
+The cards sit in one grid. Counts, company names, and which cards appear can differ by tenant and by admin level.
 
 <!-- TODO verify: which cards a tenant admin sees today. The super tenant saw 26 cards on 22 December 2026; a tenant admin saw 9 cards on 9 December 2026. A current tenant-admin capture was not in this pack. -->
 
@@ -50,7 +50,7 @@ The card text says "Grant roles and MGA / program record access through user gro
 |---|---|
 | **Filing groups** | Decide which filing records each group of people sees, and who is in each group. See [Filing groups](filing-groups.md). |
 
-OneView subscriptions are not configured on this page. Each filing group belongs to a company; that company is the only company control shown.
+Each filing group belongs to a company.
 
 ### MyCircular settings
 

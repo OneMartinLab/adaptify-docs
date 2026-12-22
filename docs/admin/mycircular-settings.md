@@ -12,7 +12,7 @@ video: ""
 
 MyCircular settings are the three cards **MyCircular automations**, **MyCircular subscriptions**, and **MyCircular imports**.
 
-**Subscriptions** on these pages is the MyCircular company setting for bureaus, lines of business, and states. It is not a OneView subscription setting.
+**Subscriptions** on these pages is the MyCircular company setting for bureaus, lines of business, and states.
 
 Companies still in MyCircular (MCA) keep automations and subscriptions there. Those records are shown here read only.
 

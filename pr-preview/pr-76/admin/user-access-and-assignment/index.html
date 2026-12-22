@@ -1,0 +1,3936 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for the Adaptify platform">
+      
+      
+      
+        <link rel="canonical" href="https://ashnaikadaptify.github.io/adaptify-docs/admin/user-access-and-assignment/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../filing-groups/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>User access and assignment - Adaptify Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <script>
+  try {
+    var adaptifyTab = localStorage.getItem("adaptify-sidebar-tab");
+    if (adaptifyTab === "home" || adaptifyTab === "bookmarks") {
+      document.documentElement.setAttribute("data-sidebar-tab", adaptifyTab);
+    }
+  } catch (e) {}
+  </script>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#user-access-and-assignment" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Adaptify Docs" class="md-header__button md-logo" aria-label="Adaptify Docs" data-md-component="logo">
+      
+  <img src="../../assets/adaptify-logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Adaptify Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              User access and assignment
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/AshNaikAdaptify/adaptify-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    AshNaikAdaptify/adaptify-docs
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Adaptify Docs" class="md-nav__button md-logo" aria-label="Adaptify Docs" data-md-component="logo">
+      
+  <img src="../../assets/adaptify-logo.png" alt="logo">
+
+    </a>
+    Adaptify Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/AshNaikAdaptify/adaptify-docs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    AshNaikAdaptify/adaptify-docs
+  </div>
+</a>
+    </div>
+  
+  <div class="adaptify-sidenav">
+    <div class="adaptify-sidenav__tabs" role="tablist" aria-label="Sidebar">
+      <button type="button" class="adaptify-sidenav__tab" role="tab" id="adaptify-tab-home" aria-controls="adaptify-panel-home" aria-selected="true" tabindex="0">Home</button>
+      <button type="button" class="adaptify-sidenav__tab" role="tab" id="adaptify-tab-bookmarks" aria-controls="adaptify-panel-bookmarks" aria-selected="false" tabindex="-1">Bookmarks</button>
+    </div>
+    <div class="adaptify-sidenav__panel" role="tabpanel" id="adaptify-panel-home" aria-labelledby="adaptify-tab-home">
+      <div class="adaptify-sidenav__tools">
+        <button type="button" class="adaptify-sidenav__tool" data-nav-expand="none" aria-label="Collapse all sections">
+          <span class="adaptify-sidenav__glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 5v2h17V5M4 11h17V9H4m0 10h17v-2H4m0-2h17v-2H4z"/></svg></span>
+          <span class="adaptify-tip" aria-hidden="true">Collapse all sections</span>
+        </button>
+        <button type="button" class="adaptify-sidenav__tool" data-nav-expand="all" aria-label="Expand all sections">
+          <span class="adaptify-sidenav__glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 3h6v4H3zm12 7h6v4h-6zm0 7h6v4h-6zm-2-4H7v5h6v2H5V9h2v2h6z"/></svg></span>
+          <span class="adaptify-tip" aria-hidden="true">Expand all sections</span>
+        </button>
+      </div>
+      <ul class="md-nav__list" data-md-scrollfix>
+        
+          
+          
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../get-started/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Introduction
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../get-started/components/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Adaptify at a glance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../get-started/sign-in/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sign in and Org Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../get-started/dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your Dashboard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../get-started/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Your first 10 minutes: tour a product
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../get-started/assistant/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Assistant
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../product-vault/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Product Vault
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Product Vault
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/bring-in-a-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bring a product into the Vault
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/before-you-start/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Before you start
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/create-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create a product
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/import-documents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Upload documents for a state
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../product-vault/process-documents/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add metadata and process documents
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_6" id="__nav_3_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Add metadata and process documents
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/process-documents/form-metadata/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add form numbers and editions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/process-documents/manual-editions-and-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add manual editions and set up rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/process-documents/run-processing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Process documents and check the rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/review-and-publish/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Review and publish
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/releases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Understand releases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/shared-assets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Shared assets across states
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_10" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../product-vault/add-a-state/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add a state to a product
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_10" id="__nav_3_10_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Add a state to a product
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/add-a-state/edit-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add a state with Edit product
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/add-a-state/from-existing-state/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Copy a state's forms to a new state
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/delete-a-state/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Delete a State
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../product-vault/delete-product/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Delete Product
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../workbench/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Project Workbench
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Project Workbench
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../workbench/create-project/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Create a project
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Create a project
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workbench/create-project/product-update/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a product update
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workbench/create-project/new-jurisdiction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a project to add a state
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workbench/update-forms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Update forms
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workbench/update-rates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Update rates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workbench/update-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Update rules
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workbench/phases/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move work through phases
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../workbench/complete-project/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Complete a project: Admitted or Non-admitted
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_7" id="__nav_4_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Complete a project: Admitted or Non-admitted
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workbench/complete-project/admitted/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Complete as Admitted (create filings)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workbench/complete-project/non-admitted/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Complete as Non-admitted
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../workbench/new-product/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Build a new product in Workbench
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_8" id="__nav_4_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Build a new product in Workbench
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workbench/new-product/start/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Start a new product project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workbench/new-product/add-documents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Add the product's documents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../workbench/new-product/finish/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Finish and publish the new product
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../release-to-new-release/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Release to New Release
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Release to New Release
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../release-to-new-release/update-in-workbench/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Update your product in Workbench
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../release-to-new-release/create-filings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Create filings from your project
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../release-to-new-release/submit-to-state/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. File with the state and record the submission
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../release-to-new-release/handle-objections/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Track objections and responses
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../release-to-new-release/approve-and-archive/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Record approval and archive
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../release-to-new-release/check-new-release/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Check the new release
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../filing-manager/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filing Manager
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Filing Manager
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../filing-manager/statuses/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filing statuses and dispositions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../oneview/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OneView
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OneView
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../oneview/filings-grid-and-filters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filings grid and filters
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../oneview/filing-detail/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filing detail
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../oneview/search-and-saved-searches/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Search and saved searches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../oneview/export/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Export filings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../oneview/libraries/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Forms and rate/rule libraries
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../oneview/reports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OneView reports
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../rating/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rating
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Rating
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rating-catalog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rating Catalog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rating/rating-structures/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rating structures
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rating/open-a-rater/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open a rater
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rating/rating-tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rating tables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rating/calculations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Calculations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rating/rate-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rate order
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../rating/test-a-rater/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Test a rater
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../intelligence/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Intelligence
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_9" id="__nav_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Intelligence
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../intelligence/clause-library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Clause Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../intelligence/statute-library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Statute Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../intelligence/objection-library/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Objection Library
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../reports/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reports
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reports
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Administration
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_11" id="__nav_11_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Administration
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User access and assignment
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User access and assignment
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+<div class="adaptify-actions">
+  <button type="button" class="adaptify-btn" data-bookmark aria-pressed="false" title="Bookmark this page"><span class="adaptify-star">&#9734;</span> <span data-bookmark-label>Bookmark</span></button>
+  <div class="adaptify-share">
+    <button type="button" class="adaptify-btn" data-share-toggle aria-expanded="false">Share</button>
+    <div class="adaptify-share__menu" hidden>
+      <button type="button" data-share="copy">Copy link</button>
+      <a data-share="email" href="#">Email</a>
+      <button type="button" data-share="native" hidden>Share via&hellip;</button>
+      <button type="button" data-share="md">Copy page as Markdown</button>
+    </div>
+  </div>
+  <span class="adaptify-toast" role="status" aria-live="polite"></span>
+</div>
+
+
+<div class="adaptify-goals">
+  <p class="adaptify-goals__title">What this page helps you do</p>
+  <ul><li>Open User access and assignment and read the User groups and Users tabs</li><li>Create a user group with a record filter, roles, and members</li><li>Add a user, open a user, and see where direct grants sit</li></ul>
+</div>
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc"><span class="md-nav__icon md-icon"></span>On this page</label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      <li class="md-nav__item">
+  <a href="#open-user-access-and-assignment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open User access and assignment
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#how-access-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How access works
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#user-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        User groups
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#create-a-user-group" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create a user group
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Users
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#add-a-user" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add a user
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#open-a-user" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open a user
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#give-a-user-a-direct-grant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Give a user a direct grant
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next
+      
+    </span>
+  </a>
+  
+</li>
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../filing-groups/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Filing groups
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mycircular-settings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MyCircular settings
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../accounts-and-tenants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Accounts and tenants
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../roles-and-permissions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roles and permissions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lists-fields-and-supporting-documents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lists, fields, and supporting documents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../serff-and-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SERFF and reference data
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../templates-and-operations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Templates and operations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preferences/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preferences
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../reference/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_12" id="__nav_12_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../reference/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+          
+          
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_13" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../support/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Support
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_13">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Support
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+        
+      </ul>
+    </div>
+    <div class="adaptify-sidenav__panel" role="tabpanel" id="adaptify-panel-bookmarks" aria-labelledby="adaptify-tab-bookmarks" hidden tabindex="0">
+      <div class="adaptify-bookmarks" data-bookmarks></div>
+    </div>
+  </div>
+</nav>
+<script>
+(function () {
+  try {
+    if (localStorage.getItem("adaptify-sidebar-tab") !== "bookmarks") return;
+  } catch (e) { return; }
+  var home = document.getElementById("adaptify-tab-home");
+  var marks = document.getElementById("adaptify-tab-bookmarks");
+  var homePanel = document.getElementById("adaptify-panel-home");
+  var marksPanel = document.getElementById("adaptify-panel-bookmarks");
+  if (!home || !marks || !homePanel || !marksPanel) return;
+  home.setAttribute("aria-selected", "false");
+  home.tabIndex = -1;
+  marks.setAttribute("aria-selected", "true");
+  marks.tabIndex = 0;
+  homePanel.hidden = true;
+  marksPanel.hidden = false;
+})();
+</script>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+<div class="adaptify-actions">
+  <button type="button" class="adaptify-btn" data-bookmark aria-pressed="false" title="Bookmark this page"><span class="adaptify-star">&#9734;</span> <span data-bookmark-label>Bookmark</span></button>
+  <div class="adaptify-share">
+    <button type="button" class="adaptify-btn" data-share-toggle aria-expanded="false">Share</button>
+    <div class="adaptify-share__menu" hidden>
+      <button type="button" data-share="copy">Copy link</button>
+      <a data-share="email" href="#">Email</a>
+      <button type="button" data-share="native" hidden>Share via&hellip;</button>
+      <button type="button" data-share="md">Copy page as Markdown</button>
+    </div>
+  </div>
+  <span class="adaptify-toast" role="status" aria-live="polite"></span>
+</div>
+
+
+<div class="adaptify-goals">
+  <p class="adaptify-goals__title">What this page helps you do</p>
+  <ul><li>Open User access and assignment and read the User groups and Users tabs</li><li>Create a user group with a record filter, roles, and members</li><li>Add a user, open a user, and see where direct grants sit</li></ul>
+</div>
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc"><span class="md-nav__icon md-icon"></span>On this page</label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      <li class="md-nav__item">
+  <a href="#open-user-access-and-assignment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open User access and assignment
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#how-access-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How access works
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#user-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        User groups
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#create-a-user-group" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Create a user group
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Users
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#add-a-user" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Add a user
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#open-a-user" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open a user
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#give-a-user-a-direct-grant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Give a user a direct grant
+      
+    </span>
+  </a>
+  
+</li><li class="md-nav__item">
+  <a href="#next" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Next
+      
+    </span>
+  </a>
+  
+</li>
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+  
+                  
+
+
+
+  <a href="https://github.com/AshNaikAdaptify/adaptify-docs/edit/main/docs/admin/user-access-and-assignment.md" title="Edit this page on GitHub" aria-label="Edit this page on GitHub" class="md-content__button md-icon" rel="edit">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20.71 7.04c.39-.39.39-1.04 0-1.41l-2.34-2.34c-.37-.39-1.02-.39-1.41 0l-1.84 1.83 3.75 3.75M3 17.25V21h3.75L17.81 9.93l-3.75-3.75z"/></svg>
+  </a>
+
+<p class="adaptify-eyebrow">Administration</p>
+
+
+  
+  <h1 id="user-access-and-assignment">User access and assignment<a class="headerlink" href="#user-access-and-assignment" title="Permanent link">&para;</a></h1>
+  
+
+
+
+  
+<p><strong>User access and assignment</strong> is the User Settings area. Roles and record filters are granted to user groups. Direct grants on a user are exceptions.</p>
+<p>Group names, role names, and counts differ by tenant. The screens below are from the Adaptify super tenant on 22 December 2026.</p>
+<h2 id="open-user-access-and-assignment">Open User access and assignment<a class="headerlink" href="#open-user-access-and-assignment" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Open <a href="../">System Administration</a>.</li>
+<li>Select <strong>User access and assignment</strong>.</li>
+<li>The intro reads "Roles and record filters are granted to user groups. Direct grants on a user are exceptions."</li>
+<li>Use the <strong>User groups</strong> and <strong>Users</strong> tabs.</li>
+</ol>
+<figure>
+  <img alt="User groups tab of User access and assignment" src="../../assets/admin/user-access-groups.webp" />
+<br />
+<figcaption>The <strong>User groups</strong> tab lists each group, its record filter, members, status, and whether assignment is on. <strong>+ New group</strong> is at the top right.</figcaption>
+</figure>
+<h2 id="how-access-works">How access works<a class="headerlink" href="#how-access-works" title="Permanent link">&para;</a></h2>
+<ul>
+<li>A user group holds roles and a record filter.</li>
+<li>A user gets access from the groups they belong to.</li>
+<li>A user in no group can sign in but sees nothing. You can add them to groups later.</li>
+<li>A direct grant is an exception, for when no group fits.</li>
+</ul>
+<p>The <strong>User access and assignment</strong> card still says "MGA / program record access". The record filter on a group has no MGA or Program field.</p>
+<h2 id="user-groups">User groups<a class="headerlink" href="#user-groups" title="Permanent link">&para;</a></h2>
+<p>The <strong>User groups</strong> tab has <strong>+ New group</strong>. Columns: <strong>GROUP</strong>, <strong>DESCRIPTION</strong>, <strong>RECORD FILTER</strong>, <strong>MEMBERS</strong>, <strong>STATUS</strong>, <strong>ASSIGNMENT</strong>.</p>
+<p>Some group descriptions read "Created from the previous roles and record access of N users." Those descriptions can disagree with the <strong>MEMBERS</strong> count.</p>
+<p>Select a group row to open it.</p>
+<figure>
+  <img alt="A user group detail with record filter, roles, and effective access" src="../../assets/admin/user-access-group-detail.webp" />
+<br />
+<figcaption>A group has <strong>Group name</strong>, <strong>Description</strong>, a <strong>Record filter</strong>, <strong>Roles</strong>, and an <strong>Effective access</strong> panel.</figcaption>
+</figure>
+<p>On the group:</p>
+<ul>
+<li><strong>Record filter.</strong> "Leave a field empty to include all values. A record is in scope when it matches every field you set." Fields: <strong>Insurance type</strong>, <strong>LOB</strong>, <strong>Group</strong>, <strong>UW company</strong>, <strong>Product</strong>. <strong>MATCHES</strong> summarizes the records in scope.</li>
+<li><strong>Effective access</strong> shows the group member, grants and where they come from, products, and whether the group is assignable.</li>
+<li><strong>Roles</strong> is a checkbox list. Each role has a short description.</li>
+</ul>
+<p>Members, <strong>Deactivate group</strong>, <strong>Delete group</strong>, and <strong>History</strong> sit below the fold on the group page. Those controls were viewed; nothing was saved.</p>
+<!-- TODO verify: the members and History section of a group. The pack captured it, but the screenshot shows a company name that cannot be published, so this page describes the controls from the flow notes only. -->
+
+<h2 id="create-a-user-group">Create a user group<a class="headerlink" href="#create-a-user-group" title="Permanent link">&para;</a></h2>
+<ol>
+<li>On <strong>User groups</strong>, select <strong>+ New group</strong>.</li>
+<li>Enter <strong>Group name</strong> and <strong>Description</strong>.</li>
+<li>Set the <strong>Record filter</strong>, or leave fields empty to include all values.</li>
+<li>Select the <strong>Roles</strong> this group grants.</li>
+<li>Under <strong>Assignment</strong>, turn on <strong>Use this group for assignment</strong> if records can be assigned to this group. Helper text: "When on, records can be assigned to this group. Members who can edit the record are eligible."</li>
+<li>Under <strong>Members</strong>, use <strong>Add member</strong> and <strong>Choose a user</strong>.</li>
+<li>Select <strong>Save group</strong>, or <strong>Cancel</strong> to leave without saving.</li>
+</ol>
+<figure>
+  <img alt="New group page with Group name, record filter, and roles" src="../../assets/admin/user-access-new-group.webp" />
+<br />
+<figcaption><strong>New group</strong> starts with <strong>Group name</strong>, the record filter, and the roles list. <strong>Effective access</strong> reads "Add members to this group to preview their access."</figcaption>
+</figure>
+<figure>
+  <img alt="Lower part of New group, with assignment, members, Cancel and Save group" src="../../assets/admin/user-access-new-group-roles.webp" />
+<br />
+<figcaption>Scroll for <strong>Assignment</strong>, <strong>Members</strong>, <strong>Cancel</strong>, and <strong>Save group</strong>.</figcaption>
+</figure>
+<p>In this capture the roles list included Filing records admin, Filing records analyst, Filing records company admin, Filing records contributor, Filing records viewer, MyCircular admin, MyCircular analyst, MyCircular basic user, MyCircular company admin, MyCircular power plus user, MyCircular power user, MyCircular viewer, Organization Administrator, Product Development, Read Only User, and User administrator. <strong>Super Admin</strong> was not in that list. Role names and descriptions differ by tenant.</p>
+<p>Nothing was saved in this capture, so this page does not describe what happens after <strong>Save group</strong>.</p>
+<h2 id="users">Users<a class="headerlink" href="#users" title="Permanent link">&para;</a></h2>
+<p>The <strong>Users</strong> tab has <strong>+ Add user</strong>. Columns: <strong>USER</strong>, <strong>STATUS</strong>, <strong>TITLE</strong>, <strong>GROUPS</strong>, <strong>DIRECT GRANTS</strong>, <strong>PRODUCTS</strong>.</p>
+<figure>
+  <img alt="Users tab of User access and assignment" src="../../assets/admin/user-access-users.webp" />
+<br />
+<figcaption>The <strong>Users</strong> tab lists status, title, groups, direct grants, and products. <strong>+ Add user</strong> is at the top right.</figcaption>
+</figure>
+<p><strong>PRODUCTS</strong> uses the form "Edit n · View n of n". <strong>DIRECT GRANTS</strong> shows <strong>None</strong> or a dash.</p>
+<p>Select a user row to open the user.</p>
+<h2 id="add-a-user">Add a user<a class="headerlink" href="#add-a-user" title="Permanent link">&para;</a></h2>
+<ol>
+<li>On <strong>Users</strong>, select <strong>+ Add user</strong>.</li>
+<li>Fill <strong>Email</strong>, <strong>First name</strong>, <strong>Last name</strong>, and <strong>Tenant user type</strong> (<strong>Internal</strong> or <strong>External</strong>).</li>
+<li>Optionally set <strong>Title</strong>, <strong>Manager</strong>, and <strong>User groups</strong>.</li>
+<li>Select <strong>+ Add user</strong>, or <strong>Cancel</strong>.</li>
+</ol>
+<figure>
+  <img alt="Add new user dialog" src="../../assets/admin/user-access-add-user.webp" />
+<br />
+<figcaption><strong>Add new user</strong> asks for email, name, tenant user type, title, manager, and user groups.</figcaption>
+</figure>
+<p>Helper text: "Roles and record access come from user groups. A user in no group can sign in but sees nothing; you can add them to groups later."</p>
+<!-- TODO verify: what changes between Internal and External tenant user type. The dialog shows both options; the pack does not record the difference. -->
+
+<p>Nothing was saved in this capture.</p>
+<h2 id="open-a-user">Open a user<a class="headerlink" href="#open-a-user" title="Permanent link">&para;</a></h2>
+<p>The user page shows status, <strong>Edit</strong>, and <strong>Actions</strong>. The summary includes <strong>TENANT USER TYPE</strong>, <strong>JOB TITLE</strong>, <strong>EMAIL</strong>, <strong>MANAGER</strong>, <strong>LAST ACTIVE</strong>, <strong>GROUPS</strong>, and <strong>DIRECT GRANTS</strong>.</p>
+<figure>
+  <img alt="User detail with group memberships and direct grants" src="../../assets/admin/user-access-user-detail.webp" />
+<br />
+<figcaption>A user page lists group memberships, effective access, and direct grants. <strong>Add a direct grant</strong> starts at the bottom of the screen.</figcaption>
+</figure>
+<ul>
+<li><strong>Group memberships</strong>: <strong>Add to group</strong>, <strong>Choose a group</strong>, <strong>Add</strong>. Each membership shows the role and whether it is assignable, with <strong>Remove</strong>.</li>
+<li><strong>Direct grants (exceptions)</strong>: "Use a direct grant only when no group fits, such as temporary coverage. Each needs a reason, and an expiry date is recommended." Empty state: "No direct grants — all access comes from groups."</li>
+</ul>
+<p><strong>Actions</strong> lists <strong>Reset password</strong>, <strong>Make Super Admin</strong>, and <strong>Remove from tenant</strong>. No deactivate action is shown on that menu.</p>
+<figure>
+  <img alt="User Actions menu with Reset password, Make Super Admin, and Remove from tenant" src="../../assets/admin/user-access-user-actions.webp" />
+<br />
+<figcaption><strong>Actions</strong> on a user lists <strong>Reset password</strong>, <strong>Make Super Admin</strong>, and <strong>Remove from tenant</strong>.</figcaption>
+</figure>
+<!-- TODO verify: whether a user can be deactivated anywhere other than this Actions menu. The menu has no deactivate item. -->
+
+<h2 id="give-a-user-a-direct-grant">Give a user a direct grant<a class="headerlink" href="#give-a-user-a-direct-grant" title="Permanent link">&para;</a></h2>
+<p>The user page has an <strong>Add a direct grant</strong> form below the fold. The form fields were not visible in the screenshots.</p>
+<!-- TODO verify: Add a direct grant form fields. The capture report lists Role, Insurance type, LOB, Group, UW company, Product, Reason, Expires, and Add direct grant. Those fields were below the fold and were not captured. -->
+
+<p>Nothing was saved, so this page does not describe the result of adding a grant, resetting a password, making a Super Admin, or removing a user from the tenant.</p>
+<h2 id="next">Next<a class="headerlink" href="#next" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../roles-and-permissions/">Roles and permissions</a></li>
+<li><a href="../">System Administration</a></li>
+</ul>
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+                
+  
+  
+  
+  
+  
+  
+  
+  <section class="adaptify-support" aria-label="Support">
+    
+    <div class="adaptify-feedback">
+      <p class="adaptify-feedback__q">Was this page helpful?</p>
+      <a class="md-button" target="_blank" rel="noopener" href="https://github.com/AshNaikAdaptify/adaptify-docs/issues/new?labels=docs&title=%5BDocs%20feedback%5D%20User%20access%20and%20assignment%20%28helpful%29&body=Page%3A%20User%20access%20and%20assignment%0APath%3A%20/admin/user-access-and-assignment/%0ASource%3A%20docs/admin/user-access-and-assignment.md%0A%0A%2A%2AWhat%20helped%20you%20most%3F%2A%2A%0A%0A%2A%2AAnything%20we%20could%20still%20improve%3F%2A%2A%0A">&#128077; Yes</a>
+      <a class="md-button" target="_blank" rel="noopener" href="https://github.com/AshNaikAdaptify/adaptify-docs/issues/new?labels=docs&title=%5BDocs%20feedback%5D%20User%20access%20and%20assignment%20%28needs%20work%29&body=Page%3A%20User%20access%20and%20assignment%0APath%3A%20/admin/user-access-and-assignment/%0ASource%3A%20docs/admin/user-access-and-assignment.md%0A%0A%2A%2AWhat%20was%20missing%20or%20unclear%3F%2A%2A%0A%0A%2A%2AWhat%20were%20you%20trying%20to%20do%3F%2A%2A%0A%0A%2A%2ASuggested%20fix%20%28optional%29%3A%2A%2A%0A">&#128078; No</a>
+    </div>
+    
+    <div class="adaptify-support__links">
+      
+      <a target="_blank" rel="noopener" href="https://github.com/AshNaikAdaptify/adaptify-docs/issues/new?labels=docs&title=%5BDocs%20problem%5D%20User%20access%20and%20assignment&body=Page%3A%20User%20access%20and%20assignment%0APath%3A%20/admin/user-access-and-assignment/%0ASource%3A%20docs/admin/user-access-and-assignment.md%0A%0A%2A%2AWhat%20is%20wrong%20on%20this%20page%3F%2A%2A%0A%0A%2A%2AWhere%20on%20the%20page%20%28heading%20or%20step%29%3F%2A%2A%0A%0A%2A%2AWhat%20did%20you%20expect%3F%2A%2A%0A">Report a problem with this page</a>
+      
+      
+    </div>
+  </section>
+  
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: System Administration">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                System Administration
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../filing-groups/" class="md-footer__link md-footer__link--next" aria-label="Next: Filing groups">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Filing groups
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.indexes", "navigation.footer", "toc.follow", "search.suggest", "search.highlight"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+  <script id="adaptify-page" type="application/json">{"md": "# User access and assignment\n\n**User access and assignment** is the User Settings area. Roles and record filters are granted to user groups. Direct grants on a user are exceptions.\n\nGroup names, role names, and counts differ by tenant. The screens below are from the Adaptify super tenant on 22 December 2026.\n\n## Open User access and assignment\n\n1. Open [System Administration](index.md).\n2. Select **User access and assignment**.\n3. The intro reads \"Roles and record filters are granted to user groups. Direct grants on a user are exceptions.\"\n4. Use the **User groups** and **Users** tabs.\n\n\u003cfigure markdown=\"span\"\u003e\n  ![User groups tab of User access and assignment](../assets/admin/user-access-groups.webp)\n  \u003cfigcaption\u003eThe \u003cstrong\u003eUser groups\u003c/strong\u003e tab lists each group, its record filter, members, status, and whether assignment is on. \u003cstrong\u003e+ New group\u003c/strong\u003e is at the top right.\u003c/figcaption\u003e\n\u003c/figure\u003e\n\n## How access works\n\n- A user group holds roles and a record filter.\n- A user gets access from the groups they belong to.\n- A user in no group can sign in but sees nothing. You can add them to groups later.\n- A direct grant is an exception, for when no group fits.\n\nThe **User access and assignment** card still says \"MGA / program record access\". The record filter on a group has no MGA or Program field.\n\n## User groups\n\nThe **User groups** tab has **+ New group**. Columns: **GROUP**, **DESCRIPTION**, **RECORD FILTER**, **MEMBERS**, **STATUS**, **ASSIGNMENT**.\n\nSome group descriptions read \"Created from the previous roles and record access of N users.\" Those descriptions can disagree with the **MEMBERS** count.\n\nSelect a group row to open it.\n\n\u003cfigure markdown=\"span\"\u003e\n  ![A user group detail with record filter, roles, and effective access](../assets/admin/user-access-group-detail.webp)\n  \u003cfigcaption\u003eA group has \u003cstrong\u003eGroup name\u003c/strong\u003e, \u003cstrong\u003eDescription\u003c/strong\u003e, a \u003cstrong\u003eRecord filter\u003c/strong\u003e, \u003cstrong\u003eRoles\u003c/strong\u003e, and an \u003cstrong\u003eEffective access\u003c/strong\u003e panel.\u003c/figcaption\u003e\n\u003c/figure\u003e\n\nOn the group:\n\n- **Record filter.** \"Leave a field empty to include all values. A record is in scope when it matches every field you set.\" Fields: **Insurance type**, **LOB**, **Group**, **UW company**, **Product**. **MATCHES** summarizes the records in scope.\n- **Effective access** shows the group member, grants and where they come from, products, and whether the group is assignable.\n- **Roles** is a checkbox list. Each role has a short description.\n\nMembers, **Deactivate group**, **Delete group**, and **History** sit below the fold on the group page. Those controls were viewed; nothing was saved.\n\n\u003c!-- TODO verify: the members and History section of a group. The pack captured it, but the screenshot shows a company name that cannot be published, so this page describes the controls from the flow notes only. --\u003e\n\n## Create a user group\n\n1. On **User groups**, select **+ New group**.\n2. Enter **Group name** and **Description**.\n3. Set the **Record filter**, or leave fields empty to include all values.\n4. Select the **Roles** this group grants.\n5. Under **Assignment**, turn on **Use this group for assignment** if records can be assigned to this group. Helper text: \"When on, records can be assigned to this group. Members who can edit the record are eligible.\"\n6. Under **Members**, use **Add member** and **Choose a user**.\n7. Select **Save group**, or **Cancel** to leave without saving.\n\n\u003cfigure markdown=\"span\"\u003e\n  ![New group page with Group name, record filter, and roles](../assets/admin/user-access-new-group.webp)\n  \u003cfigcaption\u003e\u003cstrong\u003eNew group\u003c/strong\u003e starts with \u003cstrong\u003eGroup name\u003c/strong\u003e, the record filter, and the roles list. \u003cstrong\u003eEffective access\u003c/strong\u003e reads \"Add members to this group to preview their access.\"\u003c/figcaption\u003e\n\u003c/figure\u003e\n\n\u003cfigure markdown=\"span\"\u003e\n  ![Lower part of New group, with assignment, members, Cancel and Save group](../assets/admin/user-access-new-group-roles.webp)\n  \u003cfigcaption\u003eScroll for \u003cstrong\u003eAssignment\u003c/strong\u003e, \u003cstrong\u003eMembers\u003c/strong\u003e, \u003cstrong\u003eCancel\u003c/strong\u003e, and \u003cstrong\u003eSave group\u003c/strong\u003e.\u003c/figcaption\u003e\n\u003c/figure\u003e\n\nIn this capture the roles list included Filing records admin, Filing records analyst, Filing records company admin, Filing records contributor, Filing records viewer, MyCircular admin, MyCircular analyst, MyCircular basic user, MyCircular company admin, MyCircular power plus user, MyCircular power user, MyCircular viewer, Organization Administrator, Product Development, Read Only User, and User administrator. **Super Admin** was not in that list. Role names and descriptions differ by tenant.\n\nNothing was saved in this capture, so this page does not describe what happens after **Save group**.\n\n## Users\n\nThe **Users** tab has **+ Add user**. Columns: **USER**, **STATUS**, **TITLE**, **GROUPS**, **DIRECT GRANTS**, **PRODUCTS**.\n\n\u003cfigure markdown=\"span\"\u003e\n  ![Users tab of User access and assignment](../assets/admin/user-access-users.webp)\n  \u003cfigcaption\u003eThe \u003cstrong\u003eUsers\u003c/strong\u003e tab lists status, title, groups, direct grants, and products. \u003cstrong\u003e+ Add user\u003c/strong\u003e is at the top right.\u003c/figcaption\u003e\n\u003c/figure\u003e\n\n**PRODUCTS** uses the form \"Edit n \u00b7 View n of n\". **DIRECT GRANTS** shows **None** or a dash.\n\nSelect a user row to open the user.\n\n## Add a user\n\n1. On **Users**, select **+ Add user**.\n2. Fill **Email**, **First name**, **Last name**, and **Tenant user type** (**Internal** or **External**).\n3. Optionally set **Title**, **Manager**, and **User groups**.\n4. Select **+ Add user**, or **Cancel**.\n\n\u003cfigure markdown=\"span\"\u003e\n  ![Add new user dialog](../assets/admin/user-access-add-user.webp)\n  \u003cfigcaption\u003e\u003cstrong\u003eAdd new user\u003c/strong\u003e asks for email, name, tenant user type, title, manager, and user groups.\u003c/figcaption\u003e\n\u003c/figure\u003e\n\nHelper text: \"Roles and record access come from user groups. A user in no group can sign in but sees nothing; you can add them to groups later.\"\n\n\u003c!-- TODO verify: what changes between Internal and External tenant user type. The dialog shows both options; the pack does not record the difference. --\u003e\n\nNothing was saved in this capture.\n\n## Open a user\n\nThe user page shows status, **Edit**, and **Actions**. The summary includes **TENANT USER TYPE**, **JOB TITLE**, **EMAIL**, **MANAGER**, **LAST ACTIVE**, **GROUPS**, and **DIRECT GRANTS**.\n\n\u003cfigure markdown=\"span\"\u003e\n  ![User detail with group memberships and direct grants](../assets/admin/user-access-user-detail.webp)\n  \u003cfigcaption\u003eA user page lists group memberships, effective access, and direct grants. \u003cstrong\u003eAdd a direct grant\u003c/strong\u003e starts at the bottom of the screen.\u003c/figcaption\u003e\n\u003c/figure\u003e\n\n- **Group memberships**: **Add to group**, **Choose a group**, **Add**. Each membership shows the role and whether it is assignable, with **Remove**.\n- **Direct grants (exceptions)**: \"Use a direct grant only when no group fits, such as temporary coverage. Each needs a reason, and an expiry date is recommended.\" Empty state: \"No direct grants \u2014 all access comes from groups.\"\n\n**Actions** lists **Reset password**, **Make Super Admin**, and **Remove from tenant**. No deactivate action is shown on that menu.\n\n\u003cfigure markdown=\"span\"\u003e\n  ![User Actions menu with Reset password, Make Super Admin, and Remove from tenant](../assets/admin/user-access-user-actions.webp)\n  \u003cfigcaption\u003e\u003cstrong\u003eActions\u003c/strong\u003e on a user lists \u003cstrong\u003eReset password\u003c/strong\u003e, \u003cstrong\u003eMake Super Admin\u003c/strong\u003e, and \u003cstrong\u003eRemove from tenant\u003c/strong\u003e.\u003c/figcaption\u003e\n\u003c/figure\u003e\n\n\u003c!-- TODO verify: whether a user can be deactivated anywhere other than this Actions menu. The menu has no deactivate item. --\u003e\n\n## Give a user a direct grant\n\nThe user page has an **Add a direct grant** form below the fold. The form fields were not visible in the screenshots.\n\n\u003c!-- TODO verify: Add a direct grant form fields. The capture report lists Role, Insurance type, LOB, Group, UW company, Product, Reason, Expires, and Add direct grant. Those fields were below the fold and were not captured. --\u003e\n\nNothing was saved, so this page does not describe the result of adding a grant, resetting a password, making a Super Admin, or removing a user from the tenant.\n\n## Next\n\n- [Roles and permissions](roles-and-permissions.md)\n- [System Administration](index.md)\n", "src": "admin/user-access-and-assignment.md", "title": "User access and assignment"}</script>
+  
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/features.js"></script>
+      
+    
+
+  </body>
+</html>

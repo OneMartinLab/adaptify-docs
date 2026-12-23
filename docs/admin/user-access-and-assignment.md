@@ -43,10 +43,7 @@ Some group descriptions read "Created from the previous roles and record access 
 
 Select a group row to open it.
 
-<figure markdown="span">
-  ![A user group detail with record filter, roles, and effective access](../assets/admin/user-access-group-detail.webp)
-  <figcaption>A group has <strong>Group name</strong>, <strong>Description</strong>, a <strong>Record filter</strong>, <strong>Roles</strong>, and an <strong>Effective access</strong> panel.</figcaption>
-</figure>
+<!-- TODO verify: the user group detail page. The published screenshot was removed because it showed a company name that cannot be published. -->
 
 On the group:
 
@@ -68,15 +65,9 @@ Scroll for **Members**, **Deactivate group**, **Delete group**, and **History**.
 6. Under **Members**, use **Add member** and **Choose a user**.
 7. Select **Save group**, or **Cancel** to leave without saving.
 
-<figure markdown="span">
-  ![New group page with Group name, record filter, and roles](../assets/admin/user-access-new-group.webp)
-  <figcaption><strong>New group</strong> starts with <strong>Group name</strong>, the record filter, and the roles list. <strong>Effective access</strong> reads "Add members to this group to preview their access."</figcaption>
-</figure>
+**Effective access** on New group reads "Add members to this group to preview their access."
 
-<figure markdown="span">
-  ![Lower part of New group, with assignment, members, Cancel and Save group](../assets/admin/user-access-new-group-roles.webp)
-  <figcaption>Scroll for <strong>Assignment</strong>, <strong>Members</strong>, <strong>Cancel</strong>, and <strong>Save group</strong>.</figcaption>
-</figure>
+<!-- TODO verify: the New group page. The published screenshots were removed because they showed a company name that cannot be published. -->
 
 The roles list can include Filing records admin, Filing records analyst, Filing records company admin, Filing records contributor, Filing records viewer, MyCircular admin, MyCircular analyst, MyCircular basic user, MyCircular company admin, MyCircular power plus user, MyCircular power user, MyCircular viewer, Organization Administrator, Product Development, Read Only User, and User administrator. **Super Admin** is not in that list. Role names and descriptions differ by tenant.
 

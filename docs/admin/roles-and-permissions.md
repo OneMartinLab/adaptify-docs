@@ -23,10 +23,7 @@ Role names, permission counts, and who can open these cards can differ by tenant
 
 The intro reads "Define and manage user roles, responsibilities, and access patterns".
 
-<figure markdown="span">
-  ![Role management list with totals and role rows](../assets/admin/role-management.webp)
-  <figcaption><strong>Role management</strong> shows total, system, and custom role counts. Columns are <strong>ROLE NAME</strong>, <strong>DESCRIPTION</strong>, <strong>TYPE</strong>, <strong>PERMISSIONS</strong>, and <strong>USERS</strong>.</figcaption>
-</figure>
+<!-- TODO verify: the Role management list. The published screenshot was removed because it showed a company name that cannot be published. -->
 
 Search with "Search roles by name, description, or permissions…". Select **+ Add role** to add a role. Select a row to open it.
 
@@ -38,19 +35,14 @@ The list can include Filing records and MyCircular roles, plus Organization Admi
 2. Enter **Role name** and optional **Description**.
 3. Select **+ Create role**, or **Cancel**.
 
-<figure markdown="span">
-  ![Create new role dialog](../assets/admin/role-management-add.webp)
-  <figcaption><strong>Create new role</strong> asks for <strong>Role name</strong> and <strong>Description</strong>.</figcaption>
-</figure>
-
 <!-- TODO verify: how permissions are attached when a role is first created. The create dialog only shows name and description. -->
+<!-- TODO verify: the Create new role dialog. The published screenshot was removed because it showed a company name that cannot be published. -->
 
 ### Open a role
 
-<figure markdown="span">
-  ![Role detail with users assigned and permissions selected](../assets/admin/role-detail.webp)
-  <figcaption>A role page shows <strong>USERS ASSIGNED</strong>, <strong>PERMISSIONS SELECTED</strong>, <strong>Role information</strong>, and <strong>Users</strong>. Scroll for <strong>Permissions</strong>. <strong>Save changes</strong> is at the top right.</figcaption>
-</figure>
+Select a row to open the role. The role page has **Role information**, **Users**, and **Permissions**. **Save changes** is at the top right.
+
+<!-- TODO verify: the role detail page. The published screenshot was removed because it showed a company name that cannot be published. -->
 
 ## Permission management
 

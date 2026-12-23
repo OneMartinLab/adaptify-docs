@@ -73,12 +73,10 @@ The intro reads "Resume an in-progress onboarding draft, or start a new one. Dra
 
 The landing page has no **Account management** card. The page opens at `/settings/user-provisioning`. The breadcrumb is **System Administration** › **Account management**. The heading is the current organization name.
 
-<figure markdown="span">
-  ![Account management Overview for the current organization](../assets/admin/account-management.webp)
-  <figcaption><strong>Account management</strong> has <strong>Overview</strong>, <strong>Form numbering</strong>, <strong>AI configuration</strong>, and <strong>Activity</strong>.</figcaption>
-</figure>
+**Account management** has **Overview**, **Form numbering**, **AI configuration**, and **Activity**.
 
 <!-- TODO verify: how an admin reaches /settings/user-provisioning now. The page loads by direct URL. No card and no link from Account provisioning were seen. -->
+<!-- TODO verify: Account management Overview. The published screenshot was removed because it showed a company name that cannot be published. -->
 
 ### Overview
 
@@ -90,12 +88,8 @@ The landing page has no **Account management** card. The page opens at `/setting
 
 Open **Form numbering**, then **Edit**. Segments are joined left to right. Palettes: **From the product** (Insurance type, Line of business, Group, Underwriting company, State), **Product custom fields**, and **Text and separators** (Space, Hyphen, Slash, Custom text).
 
-<figure markdown="span">
-  ![Account management Form numbering tab](../assets/admin/account-form-numbering.webp)
-  <figcaption><strong>Form numbering</strong> builds a pattern from product fields, custom fields, and separators.</figcaption>
-</figure>
-
 <!-- TODO verify: where form-number abbreviations come from. -->
+<!-- TODO verify: the Form numbering tab. The published screenshot was removed because it showed a company name that cannot be published. -->
 
 ### AI configuration
 
@@ -107,10 +101,7 @@ Open **Form numbering**, then **Edit**. Segments are joined left to right. Palet
 
 **Activity** lists account events such as **User Added** and **Item Deleted**.
 
-<figure markdown="span">
-  ![Account management Activity tab](../assets/admin/account-activity.webp)
-  <figcaption><strong>Activity</strong> is a feed of account events.</figcaption>
-</figure>
+<!-- TODO verify: the Activity tab. The published screenshot was removed because it showed a company name that cannot be published. -->
 
 ## Next
 

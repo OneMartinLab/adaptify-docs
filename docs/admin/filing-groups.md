@@ -21,10 +21,7 @@ Each group belongs to a company.
 2. Select **Filing groups**.
 3. The intro reads "People in no group see all of the company's filing records; people in groups see only those groups, one at a time."
 
-<figure markdown="span">
-  ![Filing groups list with Company, Filing group, Conditions, Members, and Updated](../assets/admin/filing-groups.webp)
-  <figcaption>The list heading is <strong>Filing groups</strong>. Columns are <strong>COMPANY</strong>, <strong>FILING GROUP</strong>, <strong>CONDITIONS</strong>, <strong>MEMBERS</strong>, and <strong>UPDATED</strong>. <strong>New filing group</strong> is at the top right.</figcaption>
-</figure>
+<!-- TODO verify: Filing groups list columns and the New filing group button. The published list screenshot was removed because it showed a company name that cannot be published. -->
 
 The **COMPANY** column has a filter control on the header.
 
@@ -44,10 +41,7 @@ The **COMPANY** column has a filter control on the header.
 4. Add people under **Members**, labelled "People in this group".
 5. Select **Save**, or **Cancel**.
 
-<figure markdown="span">
-  ![New filing group form with Company, Name, Conditions, and Members](../assets/admin/filing-groups-new.webp)
-  <figcaption><strong>New filing group</strong> has a <strong>Company</strong> dropdown and a <strong>Name</strong>. With no conditions, the group covers all of the company's filings.</figcaption>
-</figure>
+<!-- TODO verify: the New filing group form. The published screenshot was removed because it showed a company name that cannot be published. -->
 
 A filing is in the group when it meets every condition. People in the group see only its filings.
 
@@ -61,10 +55,7 @@ Members helper: "Anyone in no filing group of this company sees all of its filin
 2. Choose **Field**, **Operator**, and **Values (any of)**.
 3. Select **Remove** to drop a row.
 
-<figure markdown="span">
-  ![Add condition row with Field list open](../assets/admin/filing-groups-condition.webp)
-  <figcaption>A condition row has <strong>Field</strong>, <strong>Operator</strong>, <strong>Values (any of)</strong>, and <strong>Remove</strong>. The Field list includes <strong>Project name</strong> and <strong>Project number</strong>.</figcaption>
-</figure>
+<!-- TODO verify: the Add condition row and Field list. The published screenshot was removed because it showed a company name that cannot be published. -->
 
 The Field list includes **Line of business**, **NB eff date**, **Project name**, **Project number**, **RB eff date**, **Reviewer**, and **SERFF #**.
 <!-- Project name and Project number still use the word Project. -->
@@ -79,6 +70,5 @@ Select a filing group row. The detail page has **Cancel**, **Delete**, and **Sav
 
 ## Next
 
-- [OneView](../oneview/index.md)
 - [User access and assignment](user-access-and-assignment.md)
 - [System Administration](index.md)

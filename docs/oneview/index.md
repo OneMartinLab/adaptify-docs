@@ -45,9 +45,9 @@ To narrow the Filings grid, use the column filters, [Advanced search and saved s
 
 ## Administrator buttons
 
-The Filings toolbar also has **Add filing** and **Upload SERFF PDFs**, and each row has **Edit** and **Delete**. These appear for administrators. This cycle describes them by label only.
+The Filings toolbar also has **Add filing** and **Upload SERFF PDFs**, and each row has **Edit** and **Delete**. These appear for administrators.
 
-Administrators set up who sees which filings in **System Administration**. See [OneView projects and access](../admin/oneview-projects-and-access.md).
+Administrators set up who sees which filings in **System Administration**. See [Filing groups](../admin/filing-groups.md).
 
 ## Next
 

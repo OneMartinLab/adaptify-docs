@@ -38,7 +38,8 @@ Forgot your password? Select **Forgot password?** on the password step and follo
   <figcaption>Open your initials for <strong>Preferences</strong> and <strong>Logout</strong>. <strong>Switch tenant</strong>, <strong>Switch back to Adaptify</strong> and the Global Admin banner are admin-only.</figcaption>
 </figure>
 
-3. If you're an organization admin, your organization's name is at the top of **System Administration** → **Account management**.
+3. If you're an organization admin, open **System Administration** in the left navigation.
+<!-- TODO verify: the Account management card is gone from System Administration. How an organization admin reaches Account management (/settings/user-provisioning) to confirm the organization name is unconfirmed. -->
 
 If you don't see your organization's products, contact your organization admin.
 

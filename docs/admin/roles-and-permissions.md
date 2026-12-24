@@ -10,7 +10,7 @@ video: ""
 
 # Roles and permissions
 
-**Role management** defines roles. **Permission management** defines permissions. User groups then grant roles to people. See [User access and assignment](user-access-and-assignment.md).
+**Role management** defines roles. **Permission management** defines permissions. User groups then grant roles to people. See [User access and assignment](user-access-and-assignment.md) and [How access works](access-model.md).
 
 Role names, permission counts, and who can open these cards can differ by tenant and admin level.
 
@@ -82,5 +82,6 @@ Search with "Search permissions by name or description…". Select **+ Add permi
 
 ## Next
 
+- [How access works](access-model.md)
 - [User access and assignment](user-access-and-assignment.md)
 - [System Administration](index.md)

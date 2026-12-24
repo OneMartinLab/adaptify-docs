@@ -33,6 +33,8 @@ Group names, role names, and counts differ by tenant.
 - A user in no group can sign in but sees nothing. You can add them to groups later.
 - A direct grant is an exception, for when no group fits.
 
+See [How access works](access-model.md) for the chain from permissions to roles, user groups, and users, and for how a user group differs from a filing group.
+
 The **User access and assignment** card says "MGA / program record access". The record filter on a group has no MGA or Program field.
 
 ## User groups
@@ -129,5 +131,6 @@ The user page has an **Add a direct grant** form below the direct grants list.
 
 ## Next
 
+- [How access works](access-model.md)
 - [Roles and permissions](roles-and-permissions.md)
 - [System Administration](index.md)

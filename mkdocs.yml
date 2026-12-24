@@ -133,6 +133,7 @@ nav:
       - reports/index.md
   - Administration:
       - admin/index.md
+      - How access works: admin/access-model.md
       - User access and assignment: admin/user-access-and-assignment.md
       - Filing groups: admin/filing-groups.md
       - MyCircular settings: admin/mycircular-settings.md
